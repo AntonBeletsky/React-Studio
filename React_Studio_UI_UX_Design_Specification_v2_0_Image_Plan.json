@@ -1,0 +1,4122 @@
+{
+  "document": {
+    "title": "React Studio — UI/UX Design Specification v2.0",
+    "source_pdf": "React_Studio_UI_UX_Design_Specification_v2_0.pdf",
+    "source_docx": "React_Studio_UI_UX_Design_Specification_v2_0.docx",
+    "normative_basis": "React_Studio_Master_Technical_Specification_v2_0.pdf",
+    "version": "2.0",
+    "pdf_pages": 235,
+    "language": "ru-RU",
+    "purpose": "Machine-readable image placement plan: identifies insertion anchors in the UI/UX specification and describes each visual asset to be prepared.",
+    "important_note": "PDF page numbers refer to the supplied 235-page PDF. Insertion anchors use exact section/subsection headings and remain authoritative if pagination changes."
+  },
+  "placement_rules": {
+    "preserve_existing_ascii_drawings": true,
+    "ascii_drawings_in_document": "Drawings 01–52 are existing text/ASCII wireframes. They are reference blueprints, not replacement image assets. New visual assets should complement them and must not silently remove them.",
+    "figure_numbering": "Assign final figure numbers sequentially in document reading order after the visual asset set is approved. Keep image_id stable even if figure number changes.",
+    "caption_format": "FIGURE {number}. {title} — {image_id}",
+    "accessibility": "Every image must have alt text or a text equivalent; complex diagrams require a nearby explanation or structured data table.",
+    "source_integrity": "Visuals must reflect only behavior defined in the Master TS v2.0 and UI/UX Specification v2.0. Mark unresolved UX decisions as proposals; do not depict unsupported features as available.",
+    "screen_fidelity": "For screen mockups, show realistic React Studio window chrome, selected tool, active project/runtime status and coherent panel composition.",
+    "states": "For interactive controls and major workspaces, include default, hover/focus/selected, disabled, loading, empty, error and success states only where relevant to that component.",
+    "safety": "Permission, destructive, external network, import/export, backup/restore and AI operations must show preflight/consent/diff/recovery states where specified."
+  },
+  "summary": {
+    "image_slots": 130,
+    "parts_covered": 44,
+    "parts_with_no_image_slot": [
+      1
+    ],
+    "existing_ascii_drawings_reference_count": 52,
+    "priority_counts": {
+      "P0": 65,
+      "P1": 56,
+      "P2": 9
+    },
+    "inline_ascii_drawing_count": 26,
+    "appendix_ascii_drawing_count": 26
+  },
+  "images": [
+    {
+      "image_id": "RS-UIUX-IMG-001",
+      "part_number": 2,
+      "part_title": "ПРОДУКТОВАЯ UX-МОДЕЛЬ REACT STUDIO",
+      "anchor_heading": "2.2 Пользовательские роли и уровни опыта",
+      "pdf_page": 12,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Профили пользователей и режимы работы",
+      "asset_type": "persona_board",
+      "description": "Сопоставить типовые роли с основными рабочими поверхностями и уровнем детализации инструментов.",
+      "must_show": [
+        "Frontend developer",
+        "Component author",
+        "Full-stack / desktop developer",
+        "Learner",
+        "Основные задачи и ожидаемые инструменты"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-002",
+      "part_number": 2,
+      "part_title": "ПРОДУКТОВАЯ UX-МОДЕЛЬ REACT STUDIO",
+      "anchor_heading": "2.3 Ключевые пользовательские сценарии",
+      "pdf_page": 12,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Карта основных пользовательских сценариев",
+      "asset_type": "journey_map",
+      "description": "Показать сквозные пути от открытия проекта до визуального изменения, запуска, проверки и сборки.",
+      "must_show": [
+        "New project",
+        "Open existing project",
+        "Insert/edit reusable component",
+        "Run/build/package",
+        "Review and rollback"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-003",
+      "part_number": 2,
+      "part_title": "ПРОДУКТОВАЯ UX-МОДЕЛЬ REACT STUDIO",
+      "anchor_heading": "2.5 Информационная архитектура",
+      "pdf_page": 14,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Информационная архитектура React Studio",
+      "asset_type": "information_architecture",
+      "description": "Визуальная карта глобальных разделов, панелей, инструментов и навигационных уровней.",
+      "must_show": [
+        "Application shell",
+        "Primary workspaces",
+        "Tool-specific workspaces",
+        "Settings/help/extension surfaces"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-004",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.1 Архитектура Design System",
+      "pdf_page": 15,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Карта архитектуры дизайн-системы",
+      "asset_type": "system_map",
+      "description": "Показать токены, foundations, базовые контролы, составные элементы и продуктовые компоненты.",
+      "must_show": [
+        "Foundations",
+        "Tokens",
+        "Primitives",
+        "Composite controls",
+        "Workbench components"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-005",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.2 Цветовая система",
+      "pdf_page": 15,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Цветовые токены и семантические роли",
+      "asset_type": "token_board",
+      "description": "Показать палитру и семантические назначения цветов для фона, текста, границ, акцентов и статусов.",
+      "must_show": [
+        "Surface layers",
+        "Text hierarchy",
+        "Accent",
+        "Success / warning / danger / info",
+        "Focus and selection"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-006",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.3 Темы интерфейса",
+      "pdf_page": 16,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Light / Dark / System theme comparison",
+      "asset_type": "theme_comparison",
+      "description": "Сравнить одинаковые поверхности IDE в светлой, тёмной и системной темах.",
+      "must_show": [
+        "Workbench",
+        "Canvas",
+        "Inspector",
+        "Terminal",
+        "Dialogs"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-007",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.4 Типографика",
+      "pdf_page": 17,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Типографическая шкала IDE",
+      "asset_type": "typography_specimen",
+      "description": "Показать шрифтовые роли, размеры, веса, line-height и моноширинные code styles.",
+      "must_show": [
+        "Window title",
+        "Panel heading",
+        "Body / label / caption",
+        "Code / terminal",
+        "Numeric diagnostics"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-008",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.5 Геометрия и пространственная система",
+      "pdf_page": 17,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Сетка, размеры и плотность Workbench",
+      "asset_type": "layout_specimen",
+      "description": "Показать базовую геометрию панелей, отступы, разделители, радиусы и режимы плотности.",
+      "must_show": [
+        "Compact / comfortable density",
+        "Panel spacing",
+        "Control heights",
+        "Split ratios",
+        "Minimum sizes"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-009",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.6 Иконографика и пиктограммы",
+      "pdf_page": 18,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Семейство иконок и статусов",
+      "asset_type": "icon_sheet",
+      "description": "Систематизировать действия, типы ресурсов, статусы и состояния навигации.",
+      "must_show": [
+        "File types",
+        "Workspace tools",
+        "Status symbols",
+        "Action icons",
+        "Selected/disabled variants"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-010",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.7 Анимация и motion language",
+      "pdf_page": 18,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Motion language and reduced-motion comparison",
+      "asset_type": "motion_board",
+      "description": "Показать длительности и характер переходов панелей, вкладок, overlays и прогресса.",
+      "must_show": [
+        "Panel open/close",
+        "Tab transition",
+        "Popover/dialog",
+        "Progress feedback",
+        "Reduced-motion alternative"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-011",
+      "part_number": 3,
+      "part_title": "ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА",
+      "anchor_heading": "3.8 Плотность и масштабирование UI",
+      "pdf_page": 19,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "UI density and display scaling",
+      "asset_type": "density_comparison",
+      "description": "Сравнить compact и comfortable density, масштаб UI и поведение при увеличенном масштабе ОС.",
+      "must_show": [
+        "Same workspace in two densities",
+        "Control sizing",
+        "Typography scaling",
+        "Overflow handling"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-012",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.1 Кнопки и действия",
+      "pdf_page": 21,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Кнопки и группы действий",
+      "asset_type": "control_sheet",
+      "description": "Показать семейства кнопок и их варианты в контексте инструментальной панели IDE.",
+      "must_show": [
+        "Primary / secondary / tertiary",
+        "Icon / split / dropdown",
+        "Toggle / destructive",
+        "Default / hover / focus / disabled / loading"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-013",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.2 Элементы выбора",
+      "pdf_page": 21,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Selection controls specimen",
+      "asset_type": "control_sheet",
+      "description": "Показать checkbox, radio, switch, select, combobox и multi-select.",
+      "must_show": [
+        "Unchecked / checked",
+        "Mixed / disabled",
+        "Open dropdown",
+        "Searchable options",
+        "Validation state"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-014",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.3 Поля ввода",
+      "pdf_page": 22,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Input controls specimen",
+      "asset_type": "control_sheet",
+      "description": "Показать текстовые, числовые, path, URL, password, range, date/time и color inputs.",
+      "must_show": [
+        "Default / focused / invalid",
+        "Read-only / disabled",
+        "Browse / reveal affordances",
+        "Secret reveal control",
+        "Helper and error text"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-015",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.4 Навигационные контролы",
+      "pdf_page": 23,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Navigation controls specimen",
+      "asset_type": "control_sheet",
+      "description": "Показать tabs, breadcrumbs, tree navigation, pagination и command palette primitives.",
+      "must_show": [
+        "Active / inactive",
+        "Overflow",
+        "Keyboard focus",
+        "Nested navigation"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-016",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.6 Информационные элементы",
+      "pdf_page": 24,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Feedback and status components",
+      "asset_type": "component_sheet",
+      "description": "Показать badges, tooltip, popover, toast, progress, empty/error/success messaging.",
+      "must_show": [
+        "Severity variants",
+        "Inline and global feedback",
+        "Dismissible notifications",
+        "Progress and skeleton"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-017",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.7 Диалоги и overlays",
+      "pdf_page": 25,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Dialog and overlay family",
+      "asset_type": "component_sheet",
+      "description": "Сопоставить modal, confirmation, destructive confirmation, picker и contextual overlays.",
+      "must_show": [
+        "Modal sizes",
+        "Primary/cancel action placement",
+        "Focus trap",
+        "Backdrop",
+        "Validation and busy states"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-018",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.8 Составные контролы",
+      "pdf_page": 26,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Composite control catalogue",
+      "asset_type": "component_sheet",
+      "description": "Показать data table, tree, resizable splitter, dock panel, toolbar и status bar.",
+      "must_show": [
+        "Sorting/filtering",
+        "Selected rows",
+        "Splitter handles",
+        "Docked/floating panel",
+        "Empty/loading states"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-019",
+      "part_number": 4,
+      "part_title": "БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ",
+      "anchor_heading": "4.9 Универсальная модель состояний контролов",
+      "pdf_page": 27,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Control state matrix",
+      "asset_type": "state_matrix",
+      "description": "Свести интерактивные состояния всех базовых контролов в единую матрицу.",
+      "must_show": [
+        "Default",
+        "Hover",
+        "Active",
+        "Focus-visible",
+        "Selected",
+        "Disabled",
+        "Loading",
+        "Invalid"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-020",
+      "part_number": 5,
+      "part_title": "APPLICATION SHELL И ГЛОБАЛЬНАЯ НАВИГАЦИЯ",
+      "anchor_heading": "5.1 Главное окно приложения",
+      "pdf_page": 29,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Полный экран Application Shell",
+      "asset_type": "full_screen_mockup",
+      "description": "Главное окно IDE с меню, toolbar, левым и правым dock, центральной областью и нижней панелью.",
+      "must_show": [
+        "Main menu",
+        "Toolbar",
+        "Left dock",
+        "Editor tabs and central canvas",
+        "Inspector",
+        "Bottom dock",
+        "Status bar"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 1,
+      "related_appendix_ascii_drawing": 27,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-021",
+      "part_number": 5,
+      "part_title": "APPLICATION SHELL И ГЛОБАЛЬНАЯ НАВИГАЦИЯ",
+      "anchor_heading": "5.3 Command Palette",
+      "pdf_page": 30,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Command Palette states",
+      "asset_type": "detail_mockup",
+      "description": "Детальный макет палитры команд с поиском, категориями, результатами и состоянием no results.",
+      "must_show": [
+        "Search query",
+        "Recent commands",
+        "Category labels",
+        "Disabled command with reason",
+        "Keyboard hints"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-022",
+      "part_number": 5,
+      "part_title": "APPLICATION SHELL И ГЛОБАЛЬНАЯ НАВИГАЦИЯ",
+      "anchor_heading": "5.5 Toolbar и контекстные панели действий",
+      "pdf_page": 32,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Global and contextual toolbars",
+      "asset_type": "detail_mockup",
+      "description": "Показать глобальную панель действий и контекстные инструменты для Canvas, Code и Build.",
+      "must_show": [
+        "Run / Build / Package",
+        "Undo / Redo / Save",
+        "Viewport controls",
+        "Context-sensitive actions",
+        "Busy / success / failure"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-023",
+      "part_number": 6,
+      "part_title": "WORKBENCH, DOCKING И РАБОЧИЕ ПРОСТРАНСТВА",
+      "anchor_heading": "6.1 Общая компоновка Workbench",
+      "pdf_page": 34,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Workbench layout configurations",
+      "asset_type": "layout_comparison",
+      "description": "Сравнить типовые расположения панелей для визуальной работы, кода и диагностики.",
+      "must_show": [
+        "Design layout",
+        "Code layout",
+        "Debug layout",
+        "Panel resize handles",
+        "Restore layout action"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-024",
+      "part_number": 6,
+      "part_title": "WORKBENCH, DOCKING И РАБОЧИЕ ПРОСТРАНСТВА",
+      "anchor_heading": "6.2 Панели и docking",
+      "pdf_page": 35,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Docking and panel states",
+      "asset_type": "interaction_sheet",
+      "description": "Показать dock, floating, hidden, pinned и drag-to-dock состояния панелей.",
+      "must_show": [
+        "Dock targets",
+        "Floating panel",
+        "Pinned / auto-hide",
+        "Drop preview",
+        "Reset layout"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-025",
+      "part_number": 6,
+      "part_title": "WORKBENCH, DOCKING И РАБОЧИЕ ПРОСТРАНСТВА",
+      "anchor_heading": "6.3 Resizable и Split Workspaces",
+      "pdf_page": 36,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Split workspace variants",
+      "asset_type": "layout_comparison",
+      "description": "Показать горизонтальное и вертикальное разделение центральной рабочей области.",
+      "must_show": [
+        "Canvas + code",
+        "Code + code",
+        "Diagram + Inspector",
+        "Resize divider",
+        "Minimum pane size"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-026",
+      "part_number": 7,
+      "part_title": "СИСТЕМА ВКЛАДОК И EDITOR GROUPS",
+      "anchor_heading": "7.1 Tabbed Workspace",
+      "pdf_page": 38,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Tabbed workspace overview",
+      "asset_type": "full_screen_mockup",
+      "description": "Вкладки исходников, Canvas, Component Diagram, Diff и Asset Preview в одном workspace.",
+      "must_show": [
+        "Active / inactive tabs",
+        "Pinned and preview tabs",
+        "Dirty indicator",
+        "Overflow menu",
+        "Tab drag target"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 2,
+      "related_appendix_ascii_drawing": 28,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-027",
+      "part_number": 7,
+      "part_title": "СИСТЕМА ВКЛАДОК И EDITOR GROUPS",
+      "anchor_heading": "7.3 Editor Groups",
+      "pdf_page": 39,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Editor groups and split behavior",
+      "asset_type": "interaction_sheet",
+      "description": "Показать группы вкладок и перемещение вкладки между split-группами.",
+      "must_show": [
+        "Vertical split",
+        "Horizontal split",
+        "Move tab to group",
+        "Shared document session",
+        "Independent view state"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-028",
+      "part_number": 7,
+      "part_title": "СИСТЕМА ВКЛАДОК И EDITOR GROUPS",
+      "anchor_heading": "7.4 Жизненный цикл вкладки",
+      "pdf_page": 40,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Tab lifecycle and conflict states",
+      "asset_type": "state_matrix",
+      "description": "Показать Preview→Pinned, Clean→Dirty→Saved, Dirty→Conflict и close confirmation.",
+      "must_show": [
+        "Preview tab",
+        "Pinned tab",
+        "Dirty marker",
+        "External conflict",
+        "Save / Discard / Cancel"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-029",
+      "part_number": 8,
+      "part_title": "WELCOME SCREEN, PROJECT WIZARD И PROJECT DASHBOARD",
+      "anchor_heading": "8.1 Welcome Screen",
+      "pdf_page": 43,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Welcome Screen full view",
+      "asset_type": "full_screen_mockup",
+      "description": "Стартовый экран с созданием и открытием проектов, recent list и восстановлением недоступного пути.",
+      "must_show": [
+        "New Project",
+        "Open Project",
+        "Recent Projects",
+        "Locate / Remove / Retry",
+        "Getting Started"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 3,
+      "related_appendix_ascii_drawing": 29,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-030",
+      "part_number": 8,
+      "part_title": "WELCOME SCREEN, PROJECT WIZARD И PROJECT DASHBOARD",
+      "anchor_heading": "8.2 Project Creation Wizard",
+      "pdf_page": 44,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Project Creation Wizard flow",
+      "asset_type": "wizard_flow",
+      "description": "Последовательность мастера создания проекта с выбором типа, имени, пути, tooling и review.",
+      "must_show": [
+        "Project type",
+        "Identity and location",
+        "Language/tooling",
+        "UI foundation and quality",
+        "Repository",
+        "Review and Create"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 4,
+      "related_appendix_ascii_drawing": 30,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-031",
+      "part_number": 8,
+      "part_title": "WELCOME SCREEN, PROJECT WIZARD И PROJECT DASHBOARD",
+      "anchor_heading": "8.4 Template Gallery",
+      "pdf_page": 45,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Template Gallery within project creation",
+      "asset_type": "screen_mockup",
+      "description": "Галерея шаблонов проекта с фильтрами, карточками, превью, лицензией и совместимостью.",
+      "must_show": [
+        "Categories",
+        "Search/filter",
+        "Template cards",
+        "Publisher/version/license",
+        "Preview and support status"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-032",
+      "part_number": 8,
+      "part_title": "WELCOME SCREEN, PROJECT WIZARD И PROJECT DASHBOARD",
+      "anchor_heading": "8.5 Project Dashboard",
+      "pdf_page": 46,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Project Dashboard overview",
+      "asset_type": "screen_mockup",
+      "description": "Панель открытого проекта с командами, состоянием runtime, зависимостями и последними отчётами.",
+      "must_show": [
+        "Project identity",
+        "Run / Build / Test",
+        "Runtime state",
+        "Recent reports",
+        "Project configuration"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-033",
+      "part_number": 9,
+      "part_title": "PROJECT EXPLORER И ФАЙЛОВАЯ СТРУКТУРА",
+      "anchor_heading": "9.1 Project Explorer",
+      "pdf_page": 48,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Project Explorer tree and file states",
+      "asset_type": "full_screen_mockup",
+      "description": "Файловая структура проекта с типами ресурсов, поиском, контекстными действиями и статусами.",
+      "must_show": [
+        "Nested folders",
+        "File type icons",
+        "Search/filter",
+        "Git/modified state",
+        "External conflict"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 5,
+      "related_appendix_ascii_drawing": 31,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-034",
+      "part_number": 9,
+      "part_title": "PROJECT EXPLORER И ФАЙЛОВАЯ СТРУКТУРА",
+      "anchor_heading": "9.4 Контекстные меню Project Explorer",
+      "pdf_page": 50,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Project Explorer context menu",
+      "asset_type": "detail_mockup",
+      "description": "Контекстное меню для файла/папки с операциями создания, переименования, удаления и открытия во внешнем редакторе.",
+      "must_show": [
+        "New file/folder",
+        "Rename / Move / Delete",
+        "Open in",
+        "Reveal in OS",
+        "Copy path"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-035",
+      "part_number": 10,
+      "part_title": "COMPONENT LIBRARY, CATALOG И ПЕРЕИСПОЛЬЗОВАНИЕ",
+      "anchor_heading": "10.1 Component Library",
+      "pdf_page": 52,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Component Library panel",
+      "asset_type": "full_screen_mockup",
+      "description": "Библиотека built-in, project, workspace и external компонентов с категориями и поиском.",
+      "must_show": [
+        "Category navigation",
+        "Search",
+        "Favorites / recents",
+        "Component cards",
+        "Drag insertion"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 6,
+      "related_appendix_ascii_drawing": 32,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-036",
+      "part_number": 10,
+      "part_title": "COMPONENT LIBRARY, CATALOG И ПЕРЕИСПОЛЬЗОВАНИЕ",
+      "anchor_heading": "10.4 Component Preview",
+      "pdf_page": 54,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Component preview and variants",
+      "asset_type": "detail_mockup",
+      "description": "Предпросмотр компонента с вариантами, props, slots, пакетной информацией и лицензией.",
+      "must_show": [
+        "Live preview",
+        "Variant selector",
+        "Props summary",
+        "Slots",
+        "Package version/license"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-037",
+      "part_number": 10,
+      "part_title": "COMPONENT LIBRARY, CATALOG И ПЕРЕИСПОЛЬЗОВАНИЕ",
+      "anchor_heading": "10.5 Component Reuse Workflow",
+      "pdf_page": 55,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Definition-to-instance reuse flow",
+      "asset_type": "workflow_diagram",
+      "description": "Показать путь от создания definition до нескольких instances и изменения общей реализации.",
+      "must_show": [
+        "Component definition",
+        "Linked instances",
+        "Find usages",
+        "Edit definition updates usages",
+        "Detach confirmation"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-038",
+      "part_number": 10,
+      "part_title": "COMPONENT LIBRARY, CATALOG И ПЕРЕИСПОЛЬЗОВАНИЕ",
+      "anchor_heading": "10.7 Marketplace и каталоги компонентов",
+      "pdf_page": 56,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Component Catalog and Marketplace",
+      "asset_type": "screen_mockup",
+      "description": "Каталог пакетов компонентов с provenance, publisher, version, compatibility и license.",
+      "must_show": [
+        "Search and filters",
+        "Publisher identity",
+        "Compatibility",
+        "License details",
+        "Install review"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-039",
+      "part_number": 11,
+      "part_title": "COMPONENT TREE, DOM/LAYOUT TREE И SOURCE MAP",
+      "anchor_heading": "11.1 React Component Tree",
+      "pdf_page": 57,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "React Component Tree panel",
+      "asset_type": "detail_mockup",
+      "description": "Логическое дерево React-компонентов с Fragment, providers, conditions и collections.",
+      "must_show": [
+        "Component nodes",
+        "Conditional branches",
+        "Provider nodes",
+        "Instance selection",
+        "Source mapping status"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-040",
+      "part_number": 11,
+      "part_title": "COMPONENT TREE, DOM/LAYOUT TREE И SOURCE MAP",
+      "anchor_heading": "11.2 DOM / Layout Tree",
+      "pdf_page": 58,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "DOM and Layout Tree comparison",
+      "asset_type": "comparison_diagram",
+      "description": "Сопоставить логическое React-дерево и реальное DOM/Layout дерево без смешения понятий.",
+      "must_show": [
+        "React component node",
+        "Multiple DOM nodes",
+        "Fragment/null case",
+        "Bounds and layout",
+        "Source/origin links"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-041",
+      "part_number": 12,
+      "part_title": "COMPONENT DIAGRAM И АРХИТЕКТУРНАЯ ВИЗУАЛИЗАЦИЯ",
+      "anchor_heading": "12.1 Component Diagram Workspace",
+      "pdf_page": 61,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Component Diagram workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Полная архитектурная диаграмма компонентов с узлами и типизированными связями.",
+      "must_show": [
+        "Component cards",
+        "Composes / Imports / Context / Props edges",
+        "Zoom and pan",
+        "Auto layout",
+        "Search and source navigation"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 7,
+      "related_appendix_ascii_drawing": 33,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-042",
+      "part_number": 12,
+      "part_title": "COMPONENT DIAGRAM И АРХИТЕКТУРНАЯ ВИЗУАЛИЗАЦИЯ",
+      "anchor_heading": "12.3 Типы узлов диаграммы",
+      "pdf_page": 63,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Component Diagram node types",
+      "asset_type": "component_sheet",
+      "description": "Показать карточки local component, route, context provider, external component и intrinsic element.",
+      "must_show": [
+        "Node identity",
+        "Props and slots",
+        "Source file",
+        "Visual support status",
+        "Collapsed detail"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-043",
+      "part_number": 12,
+      "part_title": "COMPONENT DIAGRAM И АРХИТЕКТУРНАЯ ВИЗУАЛИЗАЦИЯ",
+      "anchor_heading": "12.4 Типы отношений",
+      "pdf_page": 63,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Component Diagram relationship legend",
+      "asset_type": "diagram_legend",
+      "description": "Легенда типов отношений с визуальными различиями линий, направлений и подписей.",
+      "must_show": [
+        "Composes / renders",
+        "Imports / depends on",
+        "Provides / consumes context",
+        "Passes props",
+        "Dynamic/uncertain relation"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-044",
+      "part_number": 13,
+      "part_title": "CANVAS, VISUAL EDITING И MULTI-SELECTION",
+      "anchor_heading": "13.1 Canvas Workspace",
+      "pdf_page": 66,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Canvas full workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Рабочий Canvas с настоящим runtime-приложением и рамкой выбора элемента.",
+      "must_show": [
+        "Viewport and zoom",
+        "Selection overlay",
+        "Guides/grid",
+        "Responsive preview controls",
+        "Design/Preview mode"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 8,
+      "related_appendix_ascii_drawing": 34,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-045",
+      "part_number": 13,
+      "part_title": "CANVAS, VISUAL EDITING И MULTI-SELECTION",
+      "anchor_heading": "13.3 Selection и overlays",
+      "pdf_page": 67,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Selection and measurement overlays",
+      "asset_type": "detail_mockup",
+      "description": "Детальное выделение одного элемента с bounding box, handles, spacing и контекстными подсказками.",
+      "must_show": [
+        "Selected element bounds",
+        "Resize handles",
+        "Margin/padding overlay",
+        "Parent/child breadcrumbs",
+        "Source origin"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-046",
+      "part_number": 13,
+      "part_title": "CANVAS, VISUAL EDITING И MULTI-SELECTION",
+      "anchor_heading": "13.5 Multi-Selection",
+      "pdf_page": 69,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Multi-selection on Canvas",
+      "asset_type": "interaction_sheet",
+      "description": "Показать множественный выбор элементов через marquee и клавиатуру.",
+      "must_show": [
+        "Marquee selection",
+        "Shift/Ctrl/Cmd additive selection",
+        "Selected item count",
+        "Mixed selection feedback",
+        "Keyboard focus"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 9,
+      "related_appendix_ascii_drawing": 35,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-047",
+      "part_number": 13,
+      "part_title": "CANVAS, VISUAL EDITING И MULTI-SELECTION",
+      "anchor_heading": "13.6 Bulk Editing",
+      "pdf_page": 69,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Bulk editing inspector and transaction preview",
+      "asset_type": "detail_mockup",
+      "description": "Панель общих свойств выбранных элементов и предпросмотр пакетной операции.",
+      "must_show": [
+        "Shared values",
+        "Mixed values",
+        "Skipped incompatible nodes",
+        "Affected files summary",
+        "Diff / Apply / Undo"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-048",
+      "part_number": 14,
+      "part_title": "RESPONSIVE WORKSPACE И BREAKPOINT UX",
+      "anchor_heading": "14.1 Device and Viewport Presets",
+      "pdf_page": 71,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Responsive viewport presets",
+      "asset_type": "comparison_sheet",
+      "description": "Один интерфейс на Desktop, Laptop, Tablet, Mobile и custom viewport.",
+      "must_show": [
+        "Preset controls",
+        "Viewport dimensions",
+        "Orientation",
+        "Custom dimensions",
+        "Zoom"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-049",
+      "part_number": 14,
+      "part_title": "RESPONSIVE WORKSPACE И BREAKPOINT UX",
+      "anchor_heading": "14.3 Responsive Comparison",
+      "pdf_page": 72,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Breakpoint comparison workspace",
+      "asset_type": "comparison_sheet",
+      "description": "Сравнение соседних breakpoint с фиксацией overflow, visibility и layout regressions.",
+      "must_show": [
+        "Side-by-side viewports",
+        "Active breakpoint indicator",
+        "Overflow warnings",
+        "Container query state",
+        "Responsive diff"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-050",
+      "part_number": 15,
+      "part_title": "INSPECTOR, PROPERTIES И COMPONENT METADATA",
+      "anchor_heading": "15.1 Inspector Workspace",
+      "pdf_page": 75,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Inspector full panel",
+      "asset_type": "full_screen_mockup",
+      "description": "Правая панель свойств с вкладками Props, Styles, Layout, Events, State и Metadata.",
+      "must_show": [
+        "Selected component identity",
+        "Inspector tabs",
+        "Typed property controls",
+        "Modified values",
+        "Reset and advanced actions"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-051",
+      "part_number": 15,
+      "part_title": "INSPECTOR, PROPERTIES И COMPONENT METADATA",
+      "anchor_heading": "15.2 Props Inspector",
+      "pdf_page": 75,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Typed Props editor controls",
+      "asset_type": "component_sheet",
+      "description": "Примеры редакторов props по типам: string, number, boolean, enum, array, object, children/slots.",
+      "must_show": [
+        "Type-aware controls",
+        "Required/optional marker",
+        "Validation",
+        "Dynamic binding indicator",
+        "Unsupported value fallback"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-052",
+      "part_number": 15,
+      "part_title": "INSPECTOR, PROPERTIES И COMPONENT METADATA",
+      "anchor_heading": "15.5 Events and State Inspector",
+      "pdf_page": 78,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Events and State inspector",
+      "asset_type": "detail_mockup",
+      "description": "Связь обработчиков событий, local/shared state и data binding в одном инспекторе.",
+      "must_show": [
+        "Event handlers",
+        "State values",
+        "Binding source",
+        "Action mapping",
+        "Custom code link"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-053",
+      "part_number": 16,
+      "part_title": "CSS EDITOR, CSS RULE TRACE И DESIGN TOKENS",
+      "anchor_heading": "16.1 CSS Rule Trace",
+      "pdf_page": 81,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "CSS Rule Trace workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Панель matched selectors и cascade trace для выбранного Canvas-элемента.",
+      "must_show": [
+        "Matched selectors",
+        "Source file/line",
+        "Specificity and origin",
+        "Overridden declarations",
+        "Computed vs authored values"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 10,
+      "related_appendix_ascii_drawing": 36,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-054",
+      "part_number": 16,
+      "part_title": "CSS EDITOR, CSS RULE TRACE И DESIGN TOKENS",
+      "anchor_heading": "16.4 Design Tokens Editor",
+      "pdf_page": 83,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Design Tokens editor",
+      "asset_type": "detail_mockup",
+      "description": "Редактор design tokens с назначениями, поиском usages и предпросмотром изменений.",
+      "must_show": [
+        "Token name/value",
+        "Semantic role",
+        "Theme variants",
+        "Find usages",
+        "Impact preview"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-055",
+      "part_number": 16,
+      "part_title": "CSS EDITOR, CSS RULE TRACE И DESIGN TOKENS",
+      "anchor_heading": "16.5 CSS Rule and Selector Views",
+      "pdf_page": 83,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "CSS selector and breakpoint detail",
+      "asset_type": "detail_mockup",
+      "description": "Показать selector rules, media/container conditions и source navigation.",
+      "must_show": [
+        "Selector list",
+        "Active breakpoint",
+        "Container query",
+        "Cascade layer",
+        "Edit source action"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-056",
+      "part_number": 17,
+      "part_title": "FRAMEWORK THEME MANAGER И PROJECT THEME IMPORT",
+      "anchor_heading": "17.3 Manage Themes Workspace",
+      "pdf_page": 86,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Framework Theme Manager",
+      "asset_type": "full_screen_mockup",
+      "description": "Настройки framework target, список тем, совместимость и управление установленными темами.",
+      "must_show": [
+        "Framework target/version",
+        "Active theme",
+        "Manage Themes",
+        "Compatibility status",
+        "Import/export actions"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 11,
+      "related_appendix_ascii_drawing": 37,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-057",
+      "part_number": 17,
+      "part_title": "FRAMEWORK THEME MANAGER И PROJECT THEME IMPORT",
+      "anchor_heading": "17.4 Theme Import Wizard",
+      "pdf_page": 87,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Theme import and compatibility wizard",
+      "asset_type": "wizard_flow",
+      "description": "Пошаговый импорт CSS theme с распознаванием артефакта, версии, зависимостей и assets.",
+      "must_show": [
+        "Select CSS/package",
+        "Detected framework/version",
+        "External assets and license",
+        "Compatibility result",
+        "File tree and conflicts"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-058",
+      "part_number": 17,
+      "part_title": "FRAMEWORK THEME MANAGER И PROJECT THEME IMPORT",
+      "anchor_heading": "17.5 Theme Preview and Apply",
+      "pdf_page": 88,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Theme preview, diff and apply",
+      "asset_type": "interaction_flow",
+      "description": "Показать preview до записи в проект, затем diff, confirmation, apply и rollback.",
+      "must_show": [
+        "Preview state",
+        "Patch plan",
+        "CSS entry change",
+        "Save / Cancel",
+        "Rollback confirmation"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-059",
+      "part_number": 18,
+      "part_title": "CODE EDITOR, DIFF И EXTERNAL EDITOR",
+      "anchor_heading": "18.1 Code Editor Workspace",
+      "pdf_page": 91,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Code Editor full workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Редактор TSX/TS/CSS/JSON с навигацией, вкладками и диагностикой.",
+      "must_show": [
+        "Editor tabs",
+        "Line numbers/minimap",
+        "IntelliSense",
+        "Problems markers",
+        "Source location navigation"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-060",
+      "part_number": 18,
+      "part_title": "CODE EDITOR, DIFF И EXTERNAL EDITOR",
+      "anchor_heading": "18.6 Diff и Code Comparison",
+      "pdf_page": 94,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Diff and patch review",
+      "asset_type": "detail_mockup",
+      "description": "Сравнение исходного и изменённого кода с принятием/отклонением hunks.",
+      "must_show": [
+        "Side-by-side diff",
+        "Added/removed lines",
+        "Hunk controls",
+        "File summary",
+        "Apply / rollback"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-061",
+      "part_number": 18,
+      "part_title": "CODE EDITOR, DIFF И EXTERNAL EDITOR",
+      "anchor_heading": "18.7 External Editor Integration",
+      "pdf_page": 95,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "External editor profiles and conflict UX",
+      "asset_type": "interaction_flow",
+      "description": "Показать регистрацию внешнего редактора, Open In и разрешение внешнего конфликта файла.",
+      "must_show": [
+        "Editor profile",
+        "Executable/arguments",
+        "Open in menu",
+        "External-change indicator",
+        "Compare / Reload / Keep"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-062",
+      "part_number": 19,
+      "part_title": "RUNTIME PREVIEW, BROWSER PREVIEW И DEVICE PREVIEW",
+      "anchor_heading": "19.1 Preview Workspace",
+      "pdf_page": 96,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Embedded Preview workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Предпросмотр фактического dev runtime с URL, состоянием сервера и действиями управления.",
+      "must_show": [
+        "Preview canvas",
+        "Runtime status",
+        "URL and port",
+        "Restart / Stop",
+        "Logs link"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-063",
+      "part_number": 19,
+      "part_title": "RUNTIME PREVIEW, BROWSER PREVIEW И DEVICE PREVIEW",
+      "anchor_heading": "19.2 External Browser Preview",
+      "pdf_page": 97,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Open in Browser workflow",
+      "asset_type": "interaction_flow",
+      "description": "Путь открытия активного проекта во внешнем браузере с сохранением HMR.",
+      "must_show": [
+        "Browser target",
+        "Actual dev URL",
+        "HMR status",
+        "Session controls"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-064",
+      "part_number": 19,
+      "part_title": "RUNTIME PREVIEW, BROWSER PREVIEW И DEVICE PREVIEW",
+      "anchor_heading": "19.4 LAN Preview",
+      "pdf_page": 98,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "LAN Device Preview and QR",
+      "asset_type": "detail_mockup",
+      "description": "Экран opt-in LAN preview с QR-кодом, token, сроком действия и управлением подключениями.",
+      "must_show": [
+        "Enable LAN confirmation",
+        "QR code placeholder",
+        "Temporary token status",
+        "Connected devices",
+        "Stop/revoke session"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-065",
+      "part_number": 20,
+      "part_title": "PROJECT AUDIT CENTER И WEB QUALITY DIAGNOSTICS",
+      "anchor_heading": "20.1 Audit Center Workspace",
+      "pdf_page": 100,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Project Audit Center overview",
+      "asset_type": "full_screen_mockup",
+      "description": "Центр аудита проекта с категориями, severity, confidence и ссылками на source/Canvas.",
+      "must_show": [
+        "Audit categories",
+        "Error/warning/info",
+        "Confidence label",
+        "Affected resource",
+        "Run audit / export report"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 12,
+      "related_appendix_ascii_drawing": 38,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-066",
+      "part_number": 20,
+      "part_title": "PROJECT AUDIT CENTER И WEB QUALITY DIAGNOSTICS",
+      "anchor_heading": "20.3 Audit Diagnostic Item",
+      "pdf_page": 101,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Audit diagnostic detail",
+      "asset_type": "detail_mockup",
+      "description": "Карточка диагностики с rule, confidence, пояснением, source location и доступным fix.",
+      "must_show": [
+        "Rule ID",
+        "Severity/confidence",
+        "Explanation",
+        "Source location",
+        "Suggested fix capability"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-067",
+      "part_number": 20,
+      "part_title": "PROJECT AUDIT CENTER И WEB QUALITY DIAGNOSTICS",
+      "anchor_heading": "20.5 Quick Fix Workflow",
+      "pdf_page": 103,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Audit quick-fix review flow",
+      "asset_type": "interaction_flow",
+      "description": "Показать выбор quick fix, preview diff, transaction apply и undo.",
+      "must_show": [
+        "Suggested fix",
+        "Affected files",
+        "Diff preview",
+        "Apply action",
+        "Undo and result"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-068",
+      "part_number": 21,
+      "part_title": "WEBSITE / HTML IMPORTER И МИГРАЦИОННЫЙ WORKSPACE",
+      "anchor_heading": "21.1 Import Entry Points",
+      "pdf_page": 105,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "HTML Importer entry points",
+      "asset_type": "screen_mockup",
+      "description": "Выбор HTML-файлов, папки сайта или drag-and-drop источника импорта.",
+      "must_show": [
+        "File picker",
+        "Folder picker",
+        "Drop zone",
+        "Accepted source types",
+        "Security notice"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-069",
+      "part_number": 21,
+      "part_title": "WEBSITE / HTML IMPORTER И МИГРАЦИОННЫЙ WORKSPACE",
+      "anchor_heading": "21.4 Import Analysis",
+      "pdf_page": 107,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "HTML import analysis report",
+      "asset_type": "detail_mockup",
+      "description": "Отчёт найденных страниц, CSS/JS/fonts/images, повторяющихся фрагментов и неподдерживаемого кода.",
+      "must_show": [
+        "Discovered pages",
+        "Linked assets",
+        "Framework hints",
+        "Repeated regions",
+        "Code Only/unconverted markers"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-070",
+      "part_number": 21,
+      "part_title": "WEBSITE / HTML IMPORTER И МИГРАЦИОННЫЙ WORKSPACE",
+      "anchor_heading": "21.5 Import Preview",
+      "pdf_page": 107,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "HTML import preview and destination tree",
+      "asset_type": "full_screen_mockup",
+      "description": "Предпросмотр будущей структуры React-проекта с преобразованиями, конфликтами и dependencies.",
+      "must_show": [
+        "Source/destination tree",
+        "Conversion mode",
+        "Unsupported constructs",
+        "Dependency proposal",
+        "Apply / Cancel"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 13,
+      "related_appendix_ascii_drawing": 39,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-071",
+      "part_number": 22,
+      "part_title": "ADVANCED ASSET MANAGER И MEDIA RESOURCES",
+      "anchor_heading": "22.1 Asset Manager Workspace",
+      "pdf_page": 109,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Advanced Asset Manager workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Управление изображениями, SVG, шрифтами, иконками и медиа с фильтрами и metadata.",
+      "must_show": [
+        "Grid/list toggle",
+        "Search/filter",
+        "Preview",
+        "Dimensions/size/type",
+        "Usage and duplicate status"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 14,
+      "related_appendix_ascii_drawing": 40,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-072",
+      "part_number": 22,
+      "part_title": "ADVANCED ASSET MANAGER И MEDIA RESOURCES",
+      "anchor_heading": "22.2 Image Management",
+      "pdf_page": 110,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Image optimization and variants",
+      "asset_type": "interaction_flow",
+      "description": "Показать выбор изображений, batch optimization, сравнение качества и сохранение оригинала.",
+      "must_show": [
+        "Before/after preview",
+        "Format/quality options",
+        "Size metrics",
+        "Responsive variants",
+        "Preserve original toggle"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-073",
+      "part_number": 22,
+      "part_title": "ADVANCED ASSET MANAGER И MEDIA RESOURCES",
+      "anchor_heading": "22.5 Font Manager",
+      "pdf_page": 112,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Font Manager and font specimen",
+      "asset_type": "detail_mockup",
+      "description": "Показать импорт локальных и remote fonts, family/weight/axes и license/source metadata.",
+      "must_show": [
+        "Font family",
+        "Weights/styles",
+        "Variable axes",
+        "Fallback stack",
+        "License/source information"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-074",
+      "part_number": 23,
+      "part_title": "VISUAL ANIMATION EDITOR",
+      "anchor_heading": "23.1 Animation Workspace",
+      "pdf_page": 114,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Visual Animation Editor",
+      "asset_type": "full_screen_mockup",
+      "description": "Рабочая область анимации с timeline, trigger, параметрами, easing и preview.",
+      "must_show": [
+        "Selected element",
+        "Trigger selector",
+        "Duration/delay/easing",
+        "Keyframes timeline",
+        "Play/pause/replay"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 15,
+      "related_appendix_ascii_drawing": 41,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-075",
+      "part_number": 23,
+      "part_title": "VISUAL ANIMATION EDITOR",
+      "anchor_heading": "23.5 Animation Preview",
+      "pdf_page": 117,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Animation and reduced-motion preview",
+      "asset_type": "comparison_sheet",
+      "description": "Сравнение обычного воспроизведения и reduced-motion поведения.",
+      "must_show": [
+        "Play state",
+        "Reduced-motion mode",
+        "Trigger feedback",
+        "Animation assignment list"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-076",
+      "part_number": 24,
+      "part_title": "VISUAL FORM BUILDER",
+      "anchor_heading": "24.1 Form Builder Workspace",
+      "pdf_page": 119,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Visual Form Builder",
+      "asset_type": "full_screen_mockup",
+      "description": "Canvas формы, каталог полей, layout controls и свойства выбранного поля.",
+      "must_show": [
+        "Field catalog",
+        "Form canvas",
+        "Field selection",
+        "Responsive grouping",
+        "Submit/reset actions"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 16,
+      "related_appendix_ascii_drawing": 42,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-077",
+      "part_number": 24,
+      "part_title": "VISUAL FORM BUILDER",
+      "anchor_heading": "24.4 Validation Editor",
+      "pdf_page": 121,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Form validation and errors",
+      "asset_type": "detail_mockup",
+      "description": "Редактор ограничений и визуальные состояния полей при клиентской и серверной ошибке.",
+      "must_show": [
+        "Required/min/max/pattern",
+        "Inline field errors",
+        "Submitting state",
+        "Success state",
+        "Server error focus"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-078",
+      "part_number": 25,
+      "part_title": "VISUAL CHART BUILDER",
+      "anchor_heading": "25.1 Chart Builder Workspace",
+      "pdf_page": 124,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Visual Chart Builder",
+      "asset_type": "full_screen_mockup",
+      "description": "Графический редактор графика с data sources, series, axes и preview.",
+      "must_show": [
+        "Chart canvas",
+        "Chart type picker",
+        "Data binding",
+        "Series and axes inspector",
+        "Responsive preview"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 17,
+      "related_appendix_ascii_drawing": 43,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-079",
+      "part_number": 25,
+      "part_title": "VISUAL CHART BUILDER",
+      "anchor_heading": "25.5 Chart States and Accessibility",
+      "pdf_page": 126,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Chart states and accessible fallback",
+      "asset_type": "state_matrix",
+      "description": "Показать loading, empty, error, populated и текстово-табличный fallback графика.",
+      "must_show": [
+        "Loading",
+        "No data",
+        "Error",
+        "Rendered chart",
+        "Accessible data table/summary"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-080",
+      "part_number": 26,
+      "part_title": "INTERACTIVE MEDIA И EMBED COMPONENTS",
+      "anchor_heading": "26.1 Media Component Catalog",
+      "pdf_page": 128,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Interactive media component catalogue",
+      "asset_type": "component_sheet",
+      "description": "Каталог gallery, lightbox, carousel, video/audio, responsive embeds и utility UI.",
+      "must_show": [
+        "Component families",
+        "Preview thumbnails",
+        "Props summary",
+        "Keyboard support marker",
+        "External provider status"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-081",
+      "part_number": 26,
+      "part_title": "INTERACTIVE MEDIA И EMBED COMPONENTS",
+      "anchor_heading": "26.7 Media Provider and Privacy UX",
+      "pdf_page": 132,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "External media consent and privacy",
+      "asset_type": "detail_mockup",
+      "description": "Показать разрешение внешнего media provider, домен, privacy и lazy-load настройку.",
+      "must_show": [
+        "Provider/origin",
+        "Permissions",
+        "Preview placeholder",
+        "Load on consent",
+        "Error fallback"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-082",
+      "part_number": 27,
+      "part_title": "COMPONENT ANNOTATIONS И REVIEW NOTES",
+      "anchor_heading": "27.1 Annotation Workspace",
+      "pdf_page": 133,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Component annotations overlay",
+      "asset_type": "detail_mockup",
+      "description": "Комментарии и review notes, привязанные к Canvas, component tree и diagram nodes.",
+      "must_show": [
+        "Annotation markers",
+        "Thread panel",
+        "Author/time",
+        "Resolve/reopen",
+        "Navigate to target"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-083",
+      "part_number": 27,
+      "part_title": "COMPONENT ANNOTATIONS И REVIEW NOTES",
+      "anchor_heading": "27.5 Annotation Mapping and Persistence",
+      "pdf_page": 135,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Annotation remapping and orphan states",
+      "asset_type": "state_matrix",
+      "description": "Показать перенос аннотации при rename/refactor и состояние Orphaned при неоднозначности.",
+      "must_show": [
+        "Mapped target",
+        "Remapped target",
+        "Orphaned warning",
+        "Resolve mapping",
+        "Not included in production export"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-084",
+      "part_number": 28,
+      "part_title": "CONTENT STUDIO И LOCAL CMS",
+      "anchor_heading": "28.1 Content Studio Workspace",
+      "pdf_page": 137,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Content Studio overview",
+      "asset_type": "full_screen_mockup",
+      "description": "Локальная CMS: коллекции, элементы, schema, preview и привязка к UI.",
+      "must_show": [
+        "Collections navigation",
+        "Items table",
+        "Schema editor",
+        "Preview content item",
+        "Binding status"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 18,
+      "related_appendix_ascii_drawing": 44,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-085",
+      "part_number": 28,
+      "part_title": "CONTENT STUDIO И LOCAL CMS",
+      "anchor_heading": "28.3 Content Field Types",
+      "pdf_page": 138,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "CMS field type editor",
+      "asset_type": "component_sheet",
+      "description": "Каталог полей и редактор типизированной схемы коллекции.",
+      "must_show": [
+        "Text/rich text",
+        "Number/boolean/date",
+        "URL/image/file",
+        "Enum/relation",
+        "Validation/default/help"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-086",
+      "part_number": 28,
+      "part_title": "CONTENT STUDIO И LOCAL CMS",
+      "anchor_heading": "28.4 Collection Item Management",
+      "pdf_page": 139,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Collection item table and editor",
+      "asset_type": "detail_mockup",
+      "description": "Табличный список записей с фильтрами, сортировкой, формой редактирования и bulk actions.",
+      "must_show": [
+        "Table/list",
+        "Search/filter/sort",
+        "Item editor",
+        "Relation picker",
+        "Validation state"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-087",
+      "part_number": 28,
+      "part_title": "CONTENT STUDIO И LOCAL CMS",
+      "anchor_heading": "28.6 Content-to-UI Binding",
+      "pdf_page": 141,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Content-to-UI binding flow",
+      "asset_type": "workflow_diagram",
+      "description": "Показать привязку CMS item к props, image/text/link и repeater в реальном Preview.",
+      "must_show": [
+        "Collection schema",
+        "Binding descriptor",
+        "React component",
+        "Loop/repeater",
+        "Preview and apply"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-088",
+      "part_number": 29,
+      "part_title": "TEMPLATE GALLERY И TEMPLATE MANAGEMENT",
+      "anchor_heading": "29.1 Template Gallery Workspace",
+      "pdf_page": 144,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Template Gallery overview",
+      "asset_type": "full_screen_mockup",
+      "description": "Каталог официальных, локальных и сторонних шаблонов с фильтрами и карточками.",
+      "must_show": [
+        "Categories",
+        "Search",
+        "Template cards",
+        "Publisher/license/version",
+        "Compatibility"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-089",
+      "part_number": 29,
+      "part_title": "TEMPLATE GALLERY И TEMPLATE MANAGEMENT",
+      "anchor_heading": "29.4 Create from Template",
+      "pdf_page": 146,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Template create and migration review",
+      "asset_type": "interaction_flow",
+      "description": "Путь preview file tree, dependencies, конфликты, подтверждение и создание без перезаписи файлов.",
+      "must_show": [
+        "File tree preview",
+        "Dependency list",
+        "Conflicts",
+        "License/compatibility",
+        "Create confirmation"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-090",
+      "part_number": 30,
+      "part_title": "CUSTOM EXPORT PROFILES И EXPORT AUTOMATION HOOKS",
+      "anchor_heading": "30.1 Export Workspace",
+      "pdf_page": 148,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Custom Export Profiles workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Настройка export profile, target adapter, output folder, build mode и состава файлов.",
+      "must_show": [
+        "Profile selector",
+        "Target adapter",
+        "Output and build mode",
+        "Included/excluded files",
+        "Validation status"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 24,
+      "related_appendix_ascii_drawing": 50,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-091",
+      "part_number": 30,
+      "part_title": "CUSTOM EXPORT PROFILES И EXPORT AUTOMATION HOOKS",
+      "anchor_heading": "30.4 Export Preview",
+      "pdf_page": 150,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Export plan and output review",
+      "asset_type": "detail_mockup",
+      "description": "Предварительный список создаваемых, пропущенных и преобразуемых файлов с итоговым отчётом.",
+      "must_show": [
+        "Included/omitted/transformed",
+        "Dependency closure",
+        "Output location",
+        "Warnings",
+        "Run export / cancel"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-092",
+      "part_number": 30,
+      "part_title": "CUSTOM EXPORT PROFILES И EXPORT AUTOMATION HOOKS",
+      "anchor_heading": "30.6 Hook Permissions and Execution",
+      "pdf_page": 152,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Export automation hook approval",
+      "asset_type": "interaction_flow",
+      "description": "Показать разрешение на pre/post-export hook с executable, args, cwd, timeout и отменой.",
+      "must_show": [
+        "Hook identity",
+        "Command/arguments",
+        "Working directory",
+        "Capabilities/permissions",
+        "Approve / deny / cancel"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-093",
+      "part_number": 31,
+      "part_title": "SEO И WEB QUALITY TOOLKIT",
+      "anchor_heading": "31.1 SEO Toolkit Workspace",
+      "pdf_page": 153,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "SEO and web quality workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Панель SEO для route metadata, social cards, sitemap, robots и diagnostics.",
+      "must_show": [
+        "Route list",
+        "Title/description",
+        "Social preview",
+        "Sitemap/robots status",
+        "Audit findings"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-094",
+      "part_number": 31,
+      "part_title": "SEO И WEB QUALITY TOOLKIT",
+      "anchor_heading": "31.3 Social Metadata",
+      "pdf_page": 155,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Open Graph and social card preview",
+      "asset_type": "detail_mockup",
+      "description": "Редактор social metadata с карточкой предпросмотра и проверкой изображений.",
+      "must_show": [
+        "Title/description",
+        "Image preview",
+        "Canonical URL",
+        "Validation warnings"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-095",
+      "part_number": 32,
+      "part_title": "BACKUP MANAGER И SNAPSHOT MANAGEMENT",
+      "anchor_heading": "32.1 Backup Manager Workspace",
+      "pdf_page": 158,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Backup Manager overview",
+      "asset_type": "full_screen_mockup",
+      "description": "Список snapshots с датами, объёмом, scope, source project и integrity status.",
+      "must_show": [
+        "Manual/scheduled backup",
+        "History list",
+        "Scope label",
+        "Integrity status",
+        "Restore action"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 23,
+      "related_appendix_ascii_drawing": 49,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-096",
+      "part_number": 32,
+      "part_title": "BACKUP MANAGER И SNAPSHOT MANAGEMENT",
+      "anchor_heading": "32.5 Restore Workflow",
+      "pdf_page": 161,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Restore preflight and destination selection",
+      "asset_type": "wizard_flow",
+      "description": "Пошаговое восстановление в безопасную цель с предварительным сравнением и rollback.",
+      "must_show": [
+        "Source snapshot",
+        "Target directory",
+        "Overwrite conflict check",
+        "Pre-restore backup",
+        "Restore progress/result"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-097",
+      "part_number": 33,
+      "part_title": "AI ASSISTANT И AI AGENT WORKSPACE",
+      "anchor_heading": "33.1 AI Assistant Workspace",
+      "pdf_page": 163,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "AI Assistant workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "AI chat с Ask/Plan/Agent modes, контекстом проекта, статусом provider и историей.",
+      "must_show": [
+        "Provider/model",
+        "Mode selector",
+        "Conversation",
+        "Context summary",
+        "Offline/no-provider state"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-098",
+      "part_number": 33,
+      "part_title": "AI ASSISTANT И AI AGENT WORKSPACE",
+      "anchor_heading": "33.5 Agent Plan and Tool Activity",
+      "pdf_page": 165,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Agent plan and tool activity",
+      "asset_type": "detail_mockup",
+      "description": "План агента и журнал read/write/execute инструментов с уровнем риска и прогрессом.",
+      "must_show": [
+        "Plan steps",
+        "Tool calls",
+        "Capability/risk",
+        "Progress/cancel",
+        "Audit log"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-099",
+      "part_number": 33,
+      "part_title": "AI ASSISTANT И AI AGENT WORKSPACE",
+      "anchor_heading": "33.6 Patch Review Workspace",
+      "pdf_page": 166,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "AI patch review and diff",
+      "asset_type": "full_screen_mockup",
+      "description": "Экран review patch set с перечнем файлов, unified diff, rationale и Apply/Rollback.",
+      "must_show": [
+        "File list",
+        "Diff",
+        "Rationale",
+        "Validation results",
+        "Apply / reject / rollback"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 19,
+      "related_appendix_ascii_drawing": 45,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-100",
+      "part_number": 33,
+      "part_title": "AI ASSISTANT И AI AGENT WORKSPACE",
+      "anchor_heading": "33.7 Permission and Trust Dialogs",
+      "pdf_page": 167,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "AI permission and trust dialogs",
+      "asset_type": "state_matrix",
+      "description": "Диалоговые состояния подтверждения read/write/execute, внешней передачи кода и terminal command.",
+      "must_show": [
+        "Permission scope",
+        "Provider/model disclosure",
+        "Sensitive context list",
+        "Command confirmation",
+        "Deny / allow once / trust scoped"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-101",
+      "part_number": 34,
+      "part_title": "EXTENSION PLATFORM И EXTENSION MANAGER",
+      "anchor_heading": "34.1 Extension Manager Workspace",
+      "pdf_page": 169,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Extension Manager",
+      "asset_type": "full_screen_mockup",
+      "description": "Панель установленных, доступных и обновляемых расширений с publisher и status.",
+      "must_show": [
+        "Installed list",
+        "Search/registry source",
+        "Version/compatibility",
+        "Enable/disable",
+        "Update/uninstall"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 20,
+      "related_appendix_ascii_drawing": 46,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-102",
+      "part_number": 34,
+      "part_title": "EXTENSION PLATFORM И EXTENSION MANAGER",
+      "anchor_heading": "34.4 Extension Permissions",
+      "pdf_page": 171,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Extension permission review",
+      "asset_type": "detail_mockup",
+      "description": "Просмотр capabilities расширения: file, network, process, secrets, AI tools и UI contributions.",
+      "must_show": [
+        "Publisher/origin",
+        "Requested scopes",
+        "Risk labels",
+        "Grant/revoke",
+        "Trust confirmation"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-103",
+      "part_number": 34,
+      "part_title": "EXTENSION PLATFORM И EXTENSION MANAGER",
+      "anchor_heading": "34.7 Extension Developer Experience",
+      "pdf_page": 173,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Extension developer host",
+      "asset_type": "screen_mockup",
+      "description": "Рабочая область для запуска Extension Development Host, logs, reload и diagnostics.",
+      "must_show": [
+        "Extension manifest",
+        "Development Host window",
+        "Hot reload",
+        "Logs and errors",
+        "Permission inspection"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-104",
+      "part_number": 35,
+      "part_title": "DEBUGGER, TASK RUNNER И TERMINAL WORKSPACES",
+      "anchor_heading": "35.1 Debugger Workspace",
+      "pdf_page": 175,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Debugger workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Интерфейс отладки с source editor, breakpoints, call stack, variables и watch.",
+      "must_show": [
+        "Breakpoints",
+        "Call stack",
+        "Variables/watch",
+        "Execution controls",
+        "Debug console"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 21,
+      "related_appendix_ascii_drawing": 47,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-105",
+      "part_number": 35,
+      "part_title": "DEBUGGER, TASK RUNNER И TERMINAL WORKSPACES",
+      "anchor_heading": "35.3 Task Runner Workspace",
+      "pdf_page": 177,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Task Runner and process panel",
+      "asset_type": "detail_mockup",
+      "description": "Список пользовательских задач с dependencies, progress, cancellation и problem matchers.",
+      "must_show": [
+        "Task tree",
+        "Running state",
+        "Progress/exit code",
+        "Cancel/re-run",
+        "Linked diagnostics"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-106",
+      "part_number": 35,
+      "part_title": "DEBUGGER, TASK RUNNER И TERMINAL WORKSPACES",
+      "anchor_heading": "35.4 Terminal Workspace",
+      "pdf_page": 177,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Multiple terminal sessions",
+      "asset_type": "detail_mockup",
+      "description": "Несколько терминальных сессий, split view, profiles и управление процессами.",
+      "must_show": [
+        "Terminal tabs",
+        "Split terminal",
+        "Shell profile",
+        "CWD/session status",
+        "Kill/restart"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-107",
+      "part_number": 36,
+      "part_title": "GIT И SOURCE CONTROL WORKSPACE",
+      "anchor_heading": "36.1 Source Control Overview",
+      "pdf_page": 179,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Git Source Control overview",
+      "asset_type": "full_screen_mockup",
+      "description": "Git status, changes, staging groups, current branch и команды remote.",
+      "must_show": [
+        "Branch indicator",
+        "Changed/staged/conflicted groups",
+        "Stage/unstage",
+        "Commit message",
+        "Fetch/pull/push"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 22,
+      "related_appendix_ascii_drawing": 48,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-108",
+      "part_number": 36,
+      "part_title": "GIT И SOURCE CONTROL WORKSPACE",
+      "anchor_heading": "36.4 History and Graph",
+      "pdf_page": 181,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Git history graph",
+      "asset_type": "diagram_view",
+      "description": "Граф веток и коммитов с авторами, датами и связанными изменёнными файлами.",
+      "must_show": [
+        "Commit graph",
+        "Branches/tags",
+        "Commit detail",
+        "Changed files",
+        "Open diff"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-109",
+      "part_number": 36,
+      "part_title": "GIT И SOURCE CONTROL WORKSPACE",
+      "anchor_heading": "36.7 Conflict Resolution",
+      "pdf_page": 183,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Three-way merge conflict resolution",
+      "asset_type": "comparison_sheet",
+      "description": "Сравнение base/current/incoming/result с выбором hunks и mark resolved.",
+      "must_show": [
+        "Base",
+        "Current",
+        "Incoming",
+        "Result",
+        "Accept/reject hunk"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-110",
+      "part_number": 37,
+      "part_title": "APPLICATION SETTINGS, LOCALIZATION И PERSONALIZATION",
+      "anchor_heading": "37.1 Settings Workspace",
+      "pdf_page": 185,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Application Settings workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Настройки приложения с поиском, категориями, scope и сбросом к default.",
+      "must_show": [
+        "Search settings",
+        "Category navigation",
+        "Setting controls",
+        "User/workspace/project scope",
+        "Reset to default"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-111",
+      "part_number": 37,
+      "part_title": "APPLICATION SETTINGS, LOCALIZATION И PERSONALIZATION",
+      "anchor_heading": "37.4 Localization and Language Switching",
+      "pdf_page": 187,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Localization settings and language switch",
+      "asset_type": "detail_mockup",
+      "description": "Выбор языка приложения, fallback, перезагрузка при необходимости и locale formatting preview.",
+      "must_show": [
+        "Current locale",
+        "Available language packs",
+        "Fallback status",
+        "Preview date/number formats",
+        "Restart notice"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 25,
+      "related_appendix_ascii_drawing": 51,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-112",
+      "part_number": 37,
+      "part_title": "APPLICATION SETTINGS, LOCALIZATION И PERSONALIZATION",
+      "anchor_heading": "37.5 Keyboard Shortcuts",
+      "pdf_page": 188,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Keyboard shortcut editor",
+      "asset_type": "detail_mockup",
+      "description": "Поиск, изменение, сброс и проверка конфликтов горячих клавиш.",
+      "must_show": [
+        "Command list",
+        "Current binding",
+        "Edit binding",
+        "Conflict warning",
+        "Import/export keymap"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-113",
+      "part_number": 38,
+      "part_title": "UPDATES, DESKTOP INTEGRATION, HELP И DIAGNOSTICS",
+      "anchor_heading": "38.1 Update Manager",
+      "pdf_page": 190,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Update Manager states",
+      "asset_type": "state_matrix",
+      "description": "Показать проверки обновлений, каналы, release notes, загрузку, установку и rollback/recovery.",
+      "must_show": [
+        "Up-to-date",
+        "Update available",
+        "Downloading",
+        "Restart required",
+        "Failed / rollback"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-114",
+      "part_number": 38,
+      "part_title": "UPDATES, DESKTOP INTEGRATION, HELP И DIAGNOSTICS",
+      "anchor_heading": "38.3 Window and OS Integration",
+      "pdf_page": 192,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Native desktop integration",
+      "asset_type": "screen_mockup",
+      "description": "Нативные диалоги, open-with, drag/drop и системное управление окнами.",
+      "must_show": [
+        "Open/save dialog",
+        "Drag file into IDE",
+        "Open-with association",
+        "Multi-window mode",
+        "Restore previous window"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-115",
+      "part_number": 38,
+      "part_title": "UPDATES, DESKTOP INTEGRATION, HELP И DIAGNOSTICS",
+      "anchor_heading": "38.5 Diagnostics and Issue Reporting",
+      "pdf_page": 193,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Diagnostics export review",
+      "asset_type": "interaction_flow",
+      "description": "Показать просмотр redacted diagnostic bundle перед экспортом или отправкой.",
+      "must_show": [
+        "Bundle contents",
+        "Excluded secrets/source",
+        "Preview report",
+        "Export location",
+        "Confirmation"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-116",
+      "part_number": 39,
+      "part_title": "ПЛАТФОРМЕННЫЕ РАБОЧИЕ ОБЛАСТИ И PROJECT-TYPE UX",
+      "anchor_heading": "39.1 React Web Workspace",
+      "pdf_page": 195,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "React Web project workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Основная рабочая среда для React + TypeScript + Vite проекта.",
+      "must_show": [
+        "Project type badge",
+        "Canvas/Code split",
+        "Run/Build",
+        "Framework capabilities",
+        "Diagnostics"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-117",
+      "part_number": 39,
+      "part_title": "ПЛАТФОРМЕННЫЕ РАБОЧИЕ ОБЛАСТИ И PROJECT-TYPE UX",
+      "anchor_heading": "39.2 React Desktop Workspace",
+      "pdf_page": 196,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "React Desktop / Electron project workspace",
+      "asset_type": "full_screen_mockup",
+      "description": "Рабочая область Electron-проекта с разделением main/preload/renderer и упаковкой.",
+      "must_show": [
+        "Process zones",
+        "Run desktop",
+        "Build/package targets",
+        "Preload/main files",
+        "Security diagnostics"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-118",
+      "part_number": 39,
+      "part_title": "ПЛАТФОРМЕННЫЕ РАБОЧИЕ ОБЛАСТИ И PROJECT-TYPE UX",
+      "anchor_heading": "39.5 Native Mobile Workspace",
+      "pdf_page": 198,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Native Mobile / Expo project workspace",
+      "asset_type": "screen_mockup",
+      "description": "Представление React Native/Expo с отдельным device preview и платформенными инструментами.",
+      "must_show": [
+        "Native component status",
+        "Device/emulator preview",
+        "Platform targets",
+        "Build status",
+        "Adapter support"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-119",
+      "part_number": 39,
+      "part_title": "ПЛАТФОРМЕННЫЕ РАБОЧИЕ ОБЛАСТИ И PROJECT-TYPE UX",
+      "anchor_heading": "39.7 Adapter Capability UX",
+      "pdf_page": 199,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Adapter capability and support states",
+      "asset_type": "state_matrix",
+      "description": "Единая визуализация Supported / Partial / Planned / Unsupported функций и причин ограничений.",
+      "must_show": [
+        "Capability status",
+        "Reason",
+        "Version constraints",
+        "Alternative route",
+        "Documentation link"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-120",
+      "part_number": 40,
+      "part_title": "ГЛОБАЛЬНЫЕ СОСТОЯНИЯ, ОШИБКИ И ВОССТАНОВЛЕНИЕ",
+      "anchor_heading": "40.1 Application States",
+      "pdf_page": 200,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Global application states",
+      "asset_type": "state_matrix",
+      "description": "Сводная матрица старта, загрузки, отсутствия проекта, ошибки и восстановления приложения.",
+      "must_show": [
+        "Welcome/no project",
+        "Loading",
+        "Ready",
+        "Fatal/recoverable error",
+        "Recovery in progress"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": 26,
+      "related_appendix_ascii_drawing": 52,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-121",
+      "part_number": 40,
+      "part_title": "ГЛОБАЛЬНЫЕ СОСТОЯНИЯ, ОШИБКИ И ВОССТАНОВЛЕНИЕ",
+      "anchor_heading": "40.5 Recovery and Error Experiences",
+      "pdf_page": 203,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Error recovery and data-safety flows",
+      "asset_type": "interaction_flow",
+      "description": "Сценарии unsaved changes, file conflict, interrupted task, failed restore и rollback.",
+      "must_show": [
+        "Unsaved changes",
+        "External conflict",
+        "Task interrupted",
+        "Failed transaction",
+        "Recovery actions"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-122",
+      "part_number": 40,
+      "part_title": "ГЛОБАЛЬНЫЕ СОСТОЯНИЯ, ОШИБКИ И ВОССТАНОВЛЕНИЕ",
+      "anchor_heading": "40.6 Empty, Loading and First-use States",
+      "pdf_page": 204,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Empty/loading/first-use state board",
+      "asset_type": "state_matrix",
+      "description": "Показать пустые панели, skeletons, progress, onboarding hints и retry states.",
+      "must_show": [
+        "Empty state",
+        "Loading skeleton",
+        "Progress",
+        "First-use help",
+        "Retry/error"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-123",
+      "part_number": 41,
+      "part_title": "ACCESSIBILITY, ERGONOMICS И PRODUCTIVITY UX",
+      "anchor_heading": "41.1 Accessibility Foundations",
+      "pdf_page": 205,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Accessibility review board",
+      "asset_type": "accessibility_board",
+      "description": "Показать focus order, keyboard-only navigation, contrast and screen-reader labeling examples.",
+      "must_show": [
+        "Visible focus",
+        "Keyboard order",
+        "Contrast examples",
+        "Accessible names",
+        "Error association"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-124",
+      "part_number": 41,
+      "part_title": "ACCESSIBILITY, ERGONOMICS И PRODUCTIVITY UX",
+      "anchor_heading": "41.2 Complex Surface Accessibility",
+      "pdf_page": 206,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Canvas, diagram and chart accessibility",
+      "asset_type": "accessibility_board",
+      "description": "Показать доступную клавиатурную модель сложных поверхностей и альтернативное представление данных.",
+      "must_show": [
+        "Canvas selection via keyboard",
+        "Diagram node navigation",
+        "Chart summary/table",
+        "Media keyboard controls",
+        "ARIA/label hints"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-125",
+      "part_number": 41,
+      "part_title": "ACCESSIBILITY, ERGONOMICS И PRODUCTIVITY UX",
+      "anchor_heading": "41.3 Keyboard and Productivity UX",
+      "pdf_page": 206,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Keyboard productivity map",
+      "asset_type": "workflow_diagram",
+      "description": "Карта основных shortcut groups и команд, привязанных к рабочим контекстам.",
+      "must_show": [
+        "Global shortcuts",
+        "Editor shortcuts",
+        "Canvas shortcuts",
+        "Navigation",
+        "Conflict resolution"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-126",
+      "part_number": 42,
+      "part_title": "ВИЗУАЛЬНАЯ ДОКУМЕНТАЦИЯ, ПРОТОТИПЫ И ЧЕРТЕЖИ",
+      "anchor_heading": "42.4 Виды прототипов",
+      "pdf_page": 211,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Visual deliverable taxonomy",
+      "asset_type": "taxonomy_diagram",
+      "description": "Сопоставить full-screen mockup, component sheet, state sheet, interaction flow и blueprint.",
+      "must_show": [
+        "Visual types",
+        "When to use",
+        "Required annotations",
+        "Fidelity levels"
+      ],
+      "priority": "P1",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-127",
+      "part_number": 42,
+      "part_title": "ВИЗУАЛЬНАЯ ДОКУМЕНТАЦИЯ, ПРОТОТИПЫ И ЧЕРТЕЖИ",
+      "anchor_heading": "42.5 Визуальная матрица покрытия",
+      "pdf_page": 211,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Visual coverage matrix",
+      "asset_type": "coverage_matrix",
+      "description": "Матрица частей спецификации против экранов, состояний и сценариев с отметкой покрытия.",
+      "must_show": [
+        "All 45 parts",
+        "Screen coverage",
+        "State coverage",
+        "Interaction coverage",
+        "Acceptance status"
+      ],
+      "priority": "P0",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-128",
+      "part_number": 43,
+      "part_title": "ПРАВИЛА ПОДГОТОВКИ САМОСТОЯТЕЛЬНЫХ UI/UX-ТЗ",
+      "anchor_heading": "43.1 Единый шаблон отдельного ТЗ",
+      "pdf_page": 213,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Individual UI/UX specification template sheet",
+      "asset_type": "document_template_visual",
+      "description": "Показать структуру будущего feature-level UI/UX ТЗ как визуальную схему/one-page template.",
+      "must_show": [
+        "Purpose",
+        "Scope",
+        "Screen inventory",
+        "Behavior/states",
+        "Deliverables and acceptance"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-129",
+      "part_number": 44,
+      "part_title": "ПЛАН ВЫПУСКА UI/UX-ТЗ И КОНТРОЛЬ ПОЛНОТЫ",
+      "anchor_heading": "44.3 Матрица готовности UI/UX",
+      "pdf_page": 218,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "UI/UX readiness dashboard",
+      "asset_type": "status_dashboard",
+      "description": "Матрица готовности самостоятельных дизайн-ТЗ, макетов, прототипов и QA.",
+      "must_show": [
+        "Planned / in progress / reviewed / approved",
+        "Dependencies",
+        "Coverage",
+        "Blockers",
+        "Owner/reviewer"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    },
+    {
+      "image_id": "RS-UIUX-IMG-130",
+      "part_number": 45,
+      "part_title": "ПРИЛОЖЕНИЯ И РЕЕСТРЫ",
+      "anchor_heading": "45.3 Реестр визуальных материалов",
+      "pdf_page": 221,
+      "insert_at": "После заголовка указанного подраздела и вводного абзаца; до следующего подраздела/таблицы, если изображение иллюстрирует общую область.",
+      "title": "Visual asset register",
+      "asset_type": "registry_table",
+      "description": "Пример реестра визуальных файлов и связей между image ID, section anchor и design deliverable.",
+      "must_show": [
+        "Asset ID",
+        "Section anchor",
+        "Type",
+        "Version/status",
+        "Source/design link"
+      ],
+      "priority": "P2",
+      "related_existing_ascii_drawing": null,
+      "related_appendix_ascii_drawing": null,
+      "layout_guidance": "Desktop-first, 16:10 or 16:9 for full workspace; detail/component sheets may be 4:3 or portrait where it improves legibility. Use the actual React Studio visual language defined in Part 03; do not introduce unrelated product styling.",
+      "annotation_requirements": [
+        "Image ID and figure caption",
+        "Section anchor",
+        "Relevant state or workflow labels",
+        "Callouts for non-obvious interactions"
+      ]
+    }
+  ],
+  "existing_ascii_drawings": [
+    {
+      "drawing_number": 1,
+      "title": "ГЛАВНОЕ ОКНО IDE",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 27,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 2,
+      "title": "TABBED WORKSPACE AND EDITOR GROUPS",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 28,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 3,
+      "title": "WELCOME SCREEN",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 29,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 4,
+      "title": "CREATE PROJECT WIZARD",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 30,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 5,
+      "title": "PROJECT EXPLORER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 31,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 6,
+      "title": "COMPONENT LIBRARY",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 32,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 7,
+      "title": "COMPONENT DIAGRAM",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 33,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 8,
+      "title": "CANVAS SELECTION AND MODES",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 34,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 9,
+      "title": "MULTI-SELECTION INSPECTOR",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 35,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 10,
+      "title": "CSS RULE TRACE",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 36,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 11,
+      "title": "FRAMEWORK THEME MANAGER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 37,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 12,
+      "title": "AUDIT CENTER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 38,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 13,
+      "title": "HTML IMPORTER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 39,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 14,
+      "title": "ASSET MANAGER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 40,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 15,
+      "title": "ANIMATION EDITOR",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 41,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 16,
+      "title": "FORM BUILDER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 42,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 17,
+      "title": "CHART BUILDER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 43,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 18,
+      "title": "CONTENT STUDIO",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 44,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 19,
+      "title": "AI AGENT PATCH REVIEW",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 45,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 20,
+      "title": "EXTENSION MANAGER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 46,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 21,
+      "title": "DEBUGGER AND TASKS",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 47,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 22,
+      "title": "GIT SOURCE CONTROL",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 48,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 23,
+      "title": "BACKUP MANAGER",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 49,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 24,
+      "title": "EXPORT PROFILE",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 50,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 25,
+      "title": "LOCALIZATION SETTINGS",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 51,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 26,
+      "title": "GLOBAL ERROR AND RECOVERY",
+      "location": "Inline text blueprint in the corresponding feature section",
+      "appendix_copy_number": 52,
+      "appendix_location": "Visual Drawings and Prototype Register at the end of the document",
+      "is_existing_ascii_blueprint": true
+    },
+    {
+      "drawing_number": 27,
+      "title": "ГЛАВНОЕ ОКНО IDE",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 1
+    },
+    {
+      "drawing_number": 28,
+      "title": "TABBED WORKSPACE AND EDITOR GROUPS",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 2
+    },
+    {
+      "drawing_number": 29,
+      "title": "WELCOME SCREEN",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 3
+    },
+    {
+      "drawing_number": 30,
+      "title": "CREATE PROJECT WIZARD",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 4
+    },
+    {
+      "drawing_number": 31,
+      "title": "PROJECT EXPLORER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 5
+    },
+    {
+      "drawing_number": 32,
+      "title": "COMPONENT LIBRARY",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 6
+    },
+    {
+      "drawing_number": 33,
+      "title": "COMPONENT DIAGRAM",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 7
+    },
+    {
+      "drawing_number": 34,
+      "title": "CANVAS SELECTION AND MODES",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 8
+    },
+    {
+      "drawing_number": 35,
+      "title": "MULTI-SELECTION INSPECTOR",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 9
+    },
+    {
+      "drawing_number": 36,
+      "title": "CSS RULE TRACE",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 10
+    },
+    {
+      "drawing_number": 37,
+      "title": "FRAMEWORK THEME MANAGER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 11
+    },
+    {
+      "drawing_number": 38,
+      "title": "AUDIT CENTER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 12
+    },
+    {
+      "drawing_number": 39,
+      "title": "HTML IMPORTER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 13
+    },
+    {
+      "drawing_number": 40,
+      "title": "ASSET MANAGER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 14
+    },
+    {
+      "drawing_number": 41,
+      "title": "ANIMATION EDITOR",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 15
+    },
+    {
+      "drawing_number": 42,
+      "title": "FORM BUILDER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 16
+    },
+    {
+      "drawing_number": 43,
+      "title": "CHART BUILDER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 17
+    },
+    {
+      "drawing_number": 44,
+      "title": "CONTENT STUDIO",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 18
+    },
+    {
+      "drawing_number": 45,
+      "title": "AI AGENT PATCH REVIEW",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 19
+    },
+    {
+      "drawing_number": 46,
+      "title": "EXTENSION MANAGER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 20
+    },
+    {
+      "drawing_number": 47,
+      "title": "DEBUGGER AND TASKS",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 21
+    },
+    {
+      "drawing_number": 48,
+      "title": "GIT SOURCE CONTROL",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 22
+    },
+    {
+      "drawing_number": 49,
+      "title": "BACKUP MANAGER",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 23
+    },
+    {
+      "drawing_number": 50,
+      "title": "EXPORT PROFILE",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 24
+    },
+    {
+      "drawing_number": 51,
+      "title": "LOCALIZATION SETTINGS",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 25
+    },
+    {
+      "drawing_number": 52,
+      "title": "GLOBAL ERROR AND RECOVERY",
+      "location": "Visual Drawings and Prototype Register at the end of the document",
+      "appendix_copy_number": null,
+      "appendix_location": null,
+      "is_existing_ascii_blueprint": true,
+      "duplicate_of": 26
+    }
+  ]
+}

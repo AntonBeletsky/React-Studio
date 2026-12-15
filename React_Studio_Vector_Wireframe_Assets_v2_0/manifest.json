@@ -1,0 +1,920 @@
+{
+  "document": "React Studio Vector Wireframe Atlas v2.0",
+  "source_uiux": "React Studio UI/UX Design Specification v2.0",
+  "source_ascii": "React Studio ASCII Wireframe Atlas v2.0",
+  "count": 57,
+  "drawings": [
+    {
+      "drawing_number": 1,
+      "vector_id": "RS-VECTOR-001",
+      "source_ascii_id": "RS-ASCII-001",
+      "title": "Главное окно IDE",
+      "uiux_reference": "Часть 05 — APPLICATION SHELL И ГЛОБАЛЬНАЯ НАВИГАЦИЯ; разделы 5.1–5.7.",
+      "purpose": "Показать целостную геометрию React Studio: верхние команды, боковые доки, центральное пространство, нижние инструменты и системный статус.",
+      "must_show": [
+        "Title bar и главное меню",
+        "Toolbar с Run / Build / Debug / Preview",
+        "Left Dock, Canvas/Editor, Right Inspector",
+        "Bottom Dock и Status Bar"
+      ],
+      "ux_note": "Служит общим ориентиром компоновки; конкретные инструменты далее раскрываются отдельными чертежами.",
+      "svg_file": "RS_VECTOR_001.svg"
+    },
+    {
+      "drawing_number": 2,
+      "vector_id": "RS-VECTOR-002",
+      "source_ascii_id": "RS-ASCII-002",
+      "title": "Tabbed Workspace и Editor Groups",
+      "uiux_reference": "Часть 07 — СИСТЕМА ВКЛАДОК И EDITOR GROUPS; разделы 7.1–7.6.",
+      "purpose": "Показать одновременную работу с несколькими ресурсами и инструментами, разделение редакторов и общую модель документа.",
+      "must_show": [
+        "Source tabs, Canvas, Component Diagram",
+        "Pinned и preview tabs",
+        "Вертикальный/горизонтальный split",
+        "Общий document buffer и dirty/conflict state"
+      ],
+      "ux_note": "Демонстрирует, что несколько представлений одного файла используют общую DocumentSession.",
+      "svg_file": "RS_VECTOR_002.svg"
+    },
+    {
+      "drawing_number": 3,
+      "vector_id": "RS-VECTOR-003",
+      "source_ascii_id": "RS-ASCII-003",
+      "title": "Welcome Screen",
+      "uiux_reference": "Часть 08 — WELCOME SCREEN, PROJECT WIZARD И PROJECT DASHBOARD; разделы 8.1, 8.5, 8.6.",
+      "purpose": "Показать стартовую точку приложения без открытого проекта и быстрый доступ к последним проектам.",
+      "must_show": [
+        "New Project / Open Project / Open Folder",
+        "Recent Projects и статусы",
+        "Templates, документация и shortcuts",
+        "Восстановление отсутствующего пути"
+      ],
+      "ux_note": "Отражает первый запуск и повторный вход в рабочую среду.",
+      "svg_file": "RS_VECTOR_003.svg"
+    },
+    {
+      "drawing_number": 4,
+      "vector_id": "RS-VECTOR-004",
+      "source_ascii_id": "RS-ASCII-004",
+      "title": "Create Project Wizard",
+      "uiux_reference": "Часть 08 — WELCOME SCREEN, PROJECT WIZARD И PROJECT DASHBOARD; разделы 8.2–8.3.",
+      "purpose": "Показать пошаговое создание настоящего проекта с проверкой параметров и безопасным обзором перед записью файлов.",
+      "must_show": [
+        "Project Type и Identity",
+        "Framework, package manager и CSS strategy",
+        "Quality tools и Git",
+        "Review tree, dependencies и conflicts"
+      ],
+      "ux_note": "Перед Create пользователь видит итоговую структуру и подтверждает запись/установку.",
+      "svg_file": "RS_VECTOR_004.svg"
+    },
+    {
+      "drawing_number": 5,
+      "vector_id": "RS-VECTOR-005",
+      "source_ascii_id": "RS-ASCII-005",
+      "title": "Project Explorer",
+      "uiux_reference": "Часть 09 — PROJECT EXPLORER И ФАЙЛОВАЯ СТРУКТУРА; разделы 9.1–9.5.",
+      "purpose": "Показать реальное дерево файлов, контекстные операции, поиск и визуализацию внешних/несохранённых изменений.",
+      "must_show": [
+        "Workspace roots и каталог проекта",
+        "Файлы/папки с вложенностью",
+        "Open, Reveal, Rename, Move, Delete",
+        "Find Usages и file conflict state"
+      ],
+      "ux_note": "Удаление и перемещение должны показывать затрагиваемые файлы и требовать подтверждения, когда операция разрушительная.",
+      "svg_file": "RS_VECTOR_005.svg"
+    },
+    {
+      "drawing_number": 6,
+      "vector_id": "RS-VECTOR-006",
+      "source_ascii_id": "RS-ASCII-006",
+      "title": "Component Library",
+      "uiux_reference": "Часть 10 — COMPONENT LIBRARY, CATALOG И ПЕРЕИСПОЛЬЗОВАНИЕ; разделы 10.1–10.7.",
+      "purpose": "Показать каталог built-in, project, workspace и установленных компонентов с предварительным просмотром и вставкой linked instance.",
+      "must_show": [
+        "Search, Filter, Favorites",
+        "Built-in / Project / Workspace / Packages",
+        "Preview, variants и props",
+        "Publisher, version, license, compatibility"
+      ],
+      "ux_note": "Drag-and-drop создаёт ссылочный экземпляр, а не копию JSX.",
+      "svg_file": "RS_VECTOR_006.svg"
+    },
+    {
+      "drawing_number": 7,
+      "vector_id": "RS-VECTOR-007",
+      "source_ascii_id": "RS-ASCII-007",
+      "title": "Component Diagram",
+      "uiux_reference": "Часть 12 — COMPONENT DIAGRAM И АРХИТЕКТУРНАЯ ВИЗУАЛИЗАЦИЯ; разделы 12.1–12.7.",
+      "purpose": "Показать архитектурный граф React-компонентов с типами связей и навигацией к исходникам.",
+      "must_show": [
+        "Component nodes и source path",
+        "Composes / Imports / Context / Props",
+        "Auto Layout, Filter, Zoom, Export",
+        "Legend и переход к definition"
+      ],
+      "ux_note": "Диаграмма отображает подтверждённые связи, не подменяет React Component Tree и не выдумывает runtime relationships.",
+      "svg_file": "RS_VECTOR_007.svg"
+    },
+    {
+      "drawing_number": 8,
+      "vector_id": "RS-VECTOR-008",
+      "source_ascii_id": "RS-ASCII-008",
+      "title": "Canvas Selection and Modes",
+      "uiux_reference": "Часть 13 — CANVAS, VISUAL EDITING И MULTI-SELECTION; разделы 13.1–13.4, 13.7.",
+      "purpose": "Показать настоящий runtime Canvas и различия между Design, Preview, Code и Split режимами.",
+      "must_show": [
+        "Mode switcher",
+        "Viewport presets",
+        "Selection overlay, bounds и handles",
+        "Source mapping и Inspector target"
+      ],
+      "ux_note": "Design Mode выбирает элементы; Preview Mode пропускает события в приложение.",
+      "svg_file": "RS_VECTOR_008.svg"
+    },
+    {
+      "drawing_number": 9,
+      "vector_id": "RS-VECTOR-009",
+      "source_ascii_id": "RS-ASCII-009",
+      "title": "Multi-Selection Inspector",
+      "uiux_reference": "Часть 13 — CANVAS, VISUAL EDITING И MULTI-SELECTION; разделы 13.5–13.6.",
+      "purpose": "Показать групповое выделение совместимых элементов, mixed values и пакетную транзакцию.",
+      "must_show": [
+        "Selection count и compatibility",
+        "Common / Mixed property values",
+        "Bulk actions",
+        "Skipped incompatible items, Diff, Undo"
+      ],
+      "ux_note": "Пакетное изменение применяется одной обратимой транзакцией только к совместимым элементам.",
+      "svg_file": "RS_VECTOR_009.svg"
+    },
+    {
+      "drawing_number": 10,
+      "vector_id": "RS-VECTOR-010",
+      "source_ascii_id": "RS-ASCII-010",
+      "title": "CSS Rule Trace",
+      "uiux_reference": "Часть 16 — CSS EDITOR, CSS RULE TRACE И DESIGN TOKENS; разделы 16.1–16.6.",
+      "purpose": "Показать происхождение вычисленных стилей и точный переход к декларациям в исходных CSS-файлах.",
+      "must_show": [
+        "Selected selector",
+        "Matched rules и source locations",
+        "Computed vs authored vs inherited values",
+        "Breakpoint/media condition"
+      ],
+      "ux_note": "Computed style не выдаётся за авторское правило; динамические и неопределённые значения маркируются.",
+      "svg_file": "RS_VECTOR_010.svg"
+    },
+    {
+      "drawing_number": 11,
+      "vector_id": "RS-VECTOR-011",
+      "source_ascii_id": "RS-ASCII-011",
+      "title": "Framework Theme Manager",
+      "uiux_reference": "Часть 17 — FRAMEWORK THEME MANAGER И PROJECT THEME IMPORT; разделы 17.1–17.8.",
+      "purpose": "Показать управление темами конкретного framework target и безопасное подключение CSS-темы к проекту.",
+      "must_show": [
+        "Framework target и version",
+        "Active theme и installed themes",
+        "Import / Inspect / Preview",
+        "Apply, Patch Review, Save и rollback"
+      ],
+      "ux_note": "Тема после применения должна находиться в обычных файлах проекта и не зависеть от локального кеша IDE.",
+      "svg_file": "RS_VECTOR_011.svg"
+    },
+    {
+      "drawing_number": 12,
+      "vector_id": "RS-VECTOR-012",
+      "source_ascii_id": "RS-ASCII-012",
+      "title": "Project Audit Center",
+      "uiux_reference": "Часть 20 — PROJECT AUDIT CENTER И WEB QUALITY DIAGNOSTICS; разделы 20.1–20.7.",
+      "purpose": "Показать сводный аудит проекта по качеству разметки, ссылок, доступности, SEO, CSS, ресурсам и производительности.",
+      "must_show": [
+        "Категории и severity filters",
+        "Diagnostic list и confidence",
+        "Source location и Canvas target",
+        "Suggested fix и preview diff"
+      ],
+      "ux_note": "Эвристические результаты должны иметь confidence label; quick fix требует review.",
+      "svg_file": "RS_VECTOR_012.svg"
+    },
+    {
+      "drawing_number": 13,
+      "vector_id": "RS-VECTOR-013",
+      "source_ascii_id": "RS-ASCII-013",
+      "title": "Website / HTML Importer",
+      "uiux_reference": "Часть 21 — WEBSITE / HTML IMPORTER И МИГРАЦИОННЫЙ WORKSPACE; разделы 21.1–21.6.",
+      "purpose": "Показать импорт HTML-файлов/папки, обнаружение связанных ресурсов и предлагаемые преобразования в React.",
+      "must_show": [
+        "HTML source и linked assets",
+        "Page/route mapping",
+        "Preserve / Convert / Extract Component",
+        "Unsupported scripts, path conflicts и dependency preview"
+      ],
+      "ux_note": "Импорт анализирует содержимое как данные; JavaScript источника не исполняется при разборе.",
+      "svg_file": "RS_VECTOR_013.svg"
+    },
+    {
+      "drawing_number": 14,
+      "vector_id": "RS-VECTOR-014",
+      "source_ascii_id": "RS-ASCII-014",
+      "title": "Advanced Asset Manager",
+      "uiux_reference": "Часть 22 — ADVANCED ASSET MANAGER И MEDIA RESOURCES; разделы 22.1–22.7.",
+      "purpose": "Показать управление изображениями, SVG, шрифтами, иконками и другими ресурсами проекта.",
+      "must_show": [
+        "Grid/List browser, filters и search",
+        "Preview, dimensions и metadata",
+        "Optimize variants и size metrics",
+        "License/source и usage map"
+      ],
+      "ux_note": "Оригинал сохраняется; замена возможна только после явного выбора и должна быть обратимой.",
+      "svg_file": "RS_VECTOR_014.svg"
+    },
+    {
+      "drawing_number": 15,
+      "vector_id": "RS-VECTOR-015",
+      "source_ascii_id": "RS-ASCII-015",
+      "title": "Visual Animation Editor",
+      "uiux_reference": "Часть 23 — VISUAL ANIMATION EDITOR; разделы 23.1–23.6.",
+      "purpose": "Показать назначение анимаций компонентам и CSS-селекторам через визуальные параметры и timeline.",
+      "must_show": [
+        "Target component/selector",
+        "Trigger и preset",
+        "Timeline, duration, delay, easing",
+        "Play/Pause/Replay и reduced-motion preview"
+      ],
+      "ux_note": "Результат остаётся обычным CSS/JS проекта или явно объявленной зависимостью.",
+      "svg_file": "RS_VECTOR_015.svg"
+    },
+    {
+      "drawing_number": 16,
+      "vector_id": "RS-VECTOR-016",
+      "source_ascii_id": "RS-ASCII-016",
+      "title": "Visual Form Builder",
+      "uiux_reference": "Часть 24 — VISUAL FORM BUILDER; разделы 24.1–24.6.",
+      "purpose": "Показать построение формы из каталога полей, компоновку, валидацию и конечные состояния отправки.",
+      "must_show": [
+        "Field palette и form canvas",
+        "Labels, help, required, error",
+        "Validation rules и submit adapter",
+        "Idle / Invalid / Submitting / Success / Server Error"
+      ],
+      "ux_note": "Генерируемые поля остаются редактируемыми React-компонентами с типизированной схемой.",
+      "svg_file": "RS_VECTOR_016.svg"
+    },
+    {
+      "drawing_number": 17,
+      "vector_id": "RS-VECTOR-017",
+      "source_ascii_id": "RS-ASCII-017",
+      "title": "Visual Chart Builder",
+      "uiux_reference": "Часть 25 — VISUAL CHART BUILDER; разделы 25.1–25.6.",
+      "purpose": "Показать выбор типа графика, источника данных, серий и настройки представления.",
+      "must_show": [
+        "Chart types и adapter selector",
+        "Props / State / API / CMS source",
+        "Series, axes, legend, tooltip",
+        "Empty/loading/error и accessible table fallback"
+      ],
+      "ux_note": "Chart config должен быть привязан к typed project data и поддерживаемому adapter.",
+      "svg_file": "RS_VECTOR_017.svg"
+    },
+    {
+      "drawing_number": 18,
+      "vector_id": "RS-VECTOR-018",
+      "source_ascii_id": "RS-ASCII-018",
+      "title": "Content Studio",
+      "uiux_reference": "Часть 28 — CONTENT STUDIO И LOCAL CMS; разделы 28.1–28.9.",
+      "purpose": "Показать локальные коллекции контента, поля схемы, отношения и привязку данных к React UI.",
+      "must_show": [
+        "Collections и schema fields",
+        "Items, search/filter/sort",
+        "Relations и content-to-UI binding",
+        "JSON/CSV, route adapter и SSG output"
+      ],
+      "ux_note": "Локальная CMS не изображается как production database или удалённый backend.",
+      "svg_file": "RS_VECTOR_018.svg"
+    },
+    {
+      "drawing_number": 19,
+      "vector_id": "RS-VECTOR-019",
+      "source_ascii_id": "RS-ASCII-019",
+      "title": "AI Agent Patch Review",
+      "uiux_reference": "Часть 33 — AI ASSISTANT И AI AGENT WORKSPACE; разделы 33.1–33.9.",
+      "purpose": "Показать проверку контекста, план агента и согласование набора изменений до записи в проект.",
+      "must_show": [
+        "Provider/model/context scope",
+        "Plan и tool activity",
+        "Patch file summary и unified diff",
+        "Permissions, Approve, Reject, Cancel"
+      ],
+      "ux_note": "По умолчанию агент предлагает patch; применение требует явного подтверждения.",
+      "svg_file": "RS_VECTOR_019.svg"
+    },
+    {
+      "drawing_number": 20,
+      "vector_id": "RS-VECTOR-020",
+      "source_ascii_id": "RS-ASCII-020",
+      "title": "Extension Manager",
+      "uiux_reference": "Часть 34 — EXTENSION PLATFORM И EXTENSION MANAGER; разделы 34.1–34.8.",
+      "purpose": "Показать управление установленными расширениями, происхождением пакетов, совместимостью и разрешениями.",
+      "must_show": [
+        "Installed / Registry / From File",
+        "Publisher, version, compatibility, trust",
+        "Manifest, signature, license",
+        "Enable/Disable/Update/Rollback/Uninstall"
+      ],
+      "ux_note": "Расширение не должно получать неописанные privileges; permissions видны до установки/активации.",
+      "svg_file": "RS_VECTOR_020.svg"
+    },
+    {
+      "drawing_number": 21,
+      "vector_id": "RS-VECTOR-021",
+      "source_ascii_id": "RS-ASCII-021",
+      "title": "Debugger and Tasks",
+      "uiux_reference": "Часть 35 — DEBUGGER, TASK RUNNER И TERMINAL WORKSPACES; разделы 35.1–35.5.",
+      "purpose": "Показать отладку приложения и управление пользовательскими задачами/процессами.",
+      "must_show": [
+        "Debug configuration и breakpoints",
+        "Call Stack, Variables, Watch",
+        "Continue/Pause/Step/Stop",
+        "Task Runner и multiple terminal sessions"
+      ],
+      "ux_note": "Отладка, задачи и терминал имеют явные статусы, cancel и связь с diagnostics.",
+      "svg_file": "RS_VECTOR_021.svg"
+    },
+    {
+      "drawing_number": 22,
+      "vector_id": "RS-VECTOR-022",
+      "source_ascii_id": "RS-ASCII-022",
+      "title": "Git Source Control",
+      "uiux_reference": "Часть 36 — GIT И SOURCE CONTROL WORKSPACE; разделы 36.1–36.8.",
+      "purpose": "Показать ежедневный Git workflow: staging, commit, branches, history, remotes и conflicts.",
+      "must_show": [
+        "Repository/Branch/Remote status",
+        "Staged/unstaged/conflicted changes",
+        "Commit и history",
+        "Three-way conflict: base/current/incoming/result"
+      ],
+      "ux_note": "Destructive Git actions должны иметь preview и подтверждение; force/reset/clean не запускаются молча.",
+      "svg_file": "RS_VECTOR_022.svg"
+    },
+    {
+      "drawing_number": 23,
+      "vector_id": "RS-VECTOR-023",
+      "source_ascii_id": "RS-ASCII-023",
+      "title": "Backup Manager",
+      "uiux_reference": "Часть 32 — BACKUP MANAGER И SNAPSHOT MANAGEMENT; разделы 32.1–32.6.",
+      "purpose": "Показать историю резервных копий и безопасное восстановление в новый каталог или выбранное место.",
+      "must_show": [
+        "Backup list, date, size, scope, integrity",
+        "Schedule, retention, destination",
+        "Restore target и conflicts preview",
+        "Excluded secrets и rollback status"
+      ],
+      "ux_note": "Backup не должен включать API keys и machine secrets; restore не перезаписывает проект молча.",
+      "svg_file": "RS_VECTOR_023.svg"
+    },
+    {
+      "drawing_number": 24,
+      "vector_id": "RS-VECTOR-024",
+      "source_ascii_id": "RS-ASCII-024",
+      "title": "Custom Export Profile",
+      "uiux_reference": "Часть 30 — CUSTOM EXPORT PROFILES И EXPORT AUTOMATION HOOKS; разделы 30.1–30.7.",
+      "purpose": "Показать выбор export adapter, параметров сборки, состава файлов и результата экспорта.",
+      "must_show": [
+        "Target adapter и build mode",
+        "Output directory, minify, source maps",
+        "Selected/emitted/omitted resources",
+        "Hooks, permissions, verification report"
+      ],
+      "ux_note": "Пользователь видит фактический состав артефакта; нельзя обещать standalone HTML, если adapter его не создаёт.",
+      "svg_file": "RS_VECTOR_024.svg"
+    },
+    {
+      "drawing_number": 25,
+      "vector_id": "RS-VECTOR-025",
+      "source_ascii_id": "RS-ASCII-025",
+      "title": "Localization Settings",
+      "uiux_reference": "Часть 37 — APPLICATION SETTINGS, LOCALIZATION И PERSONALIZATION; разделы 37.1–37.7.",
+      "purpose": "Показать язык интерфейса, fallback locale и диагностику отсутствующих переводов.",
+      "must_show": [
+        "Application language",
+        "Fallback locale и number/date formats",
+        "Missing translation keys",
+        "UI language separate from content locale"
+      ],
+      "ux_note": "Язык IDE не должен автоматически менять локаль контента проекта.",
+      "svg_file": "RS_VECTOR_025.svg"
+    },
+    {
+      "drawing_number": 26,
+      "vector_id": "RS-VECTOR-026",
+      "source_ascii_id": "RS-ASCII-026",
+      "title": "Global Error and Recovery",
+      "uiux_reference": "Часть 40 — ГЛОБАЛЬНЫЕ СОСТОЯНИЯ, ОШИБКИ И ВОССТАНОВЛЕНИЕ; разделы 40.1–40.6.",
+      "purpose": "Показать понятное сообщение об ошибке, неизменность исходных данных и варианты восстановления.",
+      "must_show": [
+        "Operation и причина ошибки",
+        "Project unchanged / partial failure status",
+        "Diagnostics / Retry / Change Mode / Cancel",
+        "Session and project recovery actions"
+      ],
+      "ux_note": "Ошибка должна объяснять, что уже сделано, что не сделано и как безопасно продолжить.",
+      "svg_file": "RS_VECTOR_026.svg"
+    },
+    {
+      "drawing_number": 27,
+      "vector_id": "RS-VECTOR-027",
+      "source_ascii_id": "RS-ASCII-027",
+      "title": "Design System Token Board",
+      "uiux_reference": "Часть 03 — ГЛОБАЛЬНАЯ ДИЗАЙН-СИСТЕМА; разделы 3.1–3.9.",
+      "purpose": "Свести в один экран роли цветовых, типографических, геометрических и motion-токенов.",
+      "must_show": [
+        "Light/Dark semantic surfaces",
+        "Text, border, accent and status colors",
+        "Spacing, radii, control heights",
+        "Typography and code font roles"
+      ],
+      "ux_note": "Это системный лист для согласования общего визуального языка; значения токенов берутся из Part 03.",
+      "svg_file": "RS_VECTOR_027.svg"
+    },
+    {
+      "drawing_number": 28,
+      "vector_id": "RS-VECTOR-028",
+      "source_ascii_id": "RS-ASCII-028",
+      "title": "Control Families and State Matrix",
+      "uiux_reference": "Часть 04 — БИБЛИОТЕКА БАЗОВЫХ ЭЛЕМЕНТОВ УПРАВЛЕНИЯ; разделы 4.1–4.9.",
+      "purpose": "Показать общую грамматику контролов и унифицированные интерактивные состояния.",
+      "must_show": [
+        "Button, checkbox, switch, select, input",
+        "Hover/focus/active/disabled/loading",
+        "Invalid/success/warning states",
+        "Keyboard and accessible name indicators"
+      ],
+      "ux_note": "Варианты одного control family должны быть согласованы между Inspector, Settings, dialogs и tool panels.",
+      "svg_file": "RS_VECTOR_028.svg"
+    },
+    {
+      "drawing_number": 29,
+      "vector_id": "RS-VECTOR-029",
+      "source_ascii_id": "RS-ASCII-029",
+      "title": "Workbench Docking and Layout Profiles",
+      "uiux_reference": "Часть 06 — WORKBENCH, DOCKING И РАБОЧИЕ ПРОСТРАНСТВА; разделы 6.1–6.5.",
+      "purpose": "Показать перестановку, закрепление и изменение размеров панелей, а также сохранённые профили.",
+      "must_show": [
+        "Left/right/bottom docks",
+        "Splitters and min sizes",
+        "Pinned/hidden/floating panels",
+        "Layout profiles and restore"
+      ],
+      "ux_note": "Диаграмма иллюстрирует геометрию Workbench, а не конкретное содержимое всех панелей.",
+      "svg_file": "RS_VECTOR_029.svg"
+    },
+    {
+      "drawing_number": 30,
+      "vector_id": "RS-VECTOR-030",
+      "source_ascii_id": "RS-ASCII-030",
+      "title": "Command Palette and Global Menus",
+      "uiux_reference": "Часть 05 — APPLICATION SHELL И ГЛОБАЛЬНАЯ НАВИГАЦИЯ; разделы 5.2–5.5, 41.3.",
+      "purpose": "Показать единый доступ к командам ядра и расширений с поиском, категорией и shortcut hints.",
+      "must_show": [
+        "File/Edit/View/Project menus",
+        "Fuzzy command search",
+        "Recent commands and categories",
+        "Shortcut and permission state"
+      ],
+      "ux_note": "Команда без доступной capability должна показывать причину disabled или быть скрыта из контекста.",
+      "svg_file": "RS_VECTOR_030.svg"
+    },
+    {
+      "drawing_number": 31,
+      "vector_id": "RS-VECTOR-031",
+      "source_ascii_id": "RS-ASCII-031",
+      "title": "Component Tree, DOM Tree and Source Map",
+      "uiux_reference": "Часть 11 — COMPONENT TREE, DOM/LAYOUT TREE И SOURCE MAP; разделы 11.1–11.5.",
+      "purpose": "Развести логическое React-дерево, фактическое DOM/Layout-дерево и карту происхождения исходников.",
+      "must_show": [
+        "React component hierarchy",
+        "DOM/Layout nodes and bounds",
+        "Design Layer supported nodes",
+        "Source file/symbol/runtime instance mapping"
+      ],
+      "ux_note": "Нельзя выдавать DOM nodes за React components; unknown mapping обозначается Partial/Code Only.",
+      "svg_file": "RS_VECTOR_031.svg"
+    },
+    {
+      "drawing_number": 32,
+      "vector_id": "RS-VECTOR-032",
+      "source_ascii_id": "RS-ASCII-032",
+      "title": "Responsive Workspace and Breakpoint Comparison",
+      "uiux_reference": "Часть 14 — RESPONSIVE WORKSPACE И BREAKPOINT UX; разделы 14.1–14.5.",
+      "purpose": "Показать одновременное сравнение viewport и активных media/container breakpoints.",
+      "must_show": [
+        "Desktop/tablet/mobile presets",
+        "Custom viewport dimensions",
+        "Active breakpoint indicator",
+        "Overflow and layout diagnostics"
+      ],
+      "ux_note": "Viewport presets описывают preview проекта, а не адаптивность самой IDE.",
+      "svg_file": "RS_VECTOR_032.svg"
+    },
+    {
+      "drawing_number": 33,
+      "vector_id": "RS-VECTOR-033",
+      "source_ascii_id": "RS-ASCII-033",
+      "title": "Inspector Tabs and Component Metadata",
+      "uiux_reference": "Часть 15 — INSPECTOR, PROPERTIES И COMPONENT METADATA; разделы 15.1–15.7.",
+      "purpose": "Показать структуру Inspector и разные категории свойств выбранного React component instance.",
+      "must_show": [
+        "Props, Styles, Layout",
+        "Events, State, Metadata",
+        "Definition vs instance values",
+        "Inherited, computed and mixed states"
+      ],
+      "ux_note": "Inspector должен различать значения definition и локальные значения конкретного instance.",
+      "svg_file": "RS_VECTOR_033.svg"
+    },
+    {
+      "drawing_number": 34,
+      "vector_id": "RS-VECTOR-034",
+      "source_ascii_id": "RS-ASCII-034",
+      "title": "Framework Theme Import and Apply Flow",
+      "uiux_reference": "Часть 17 — FRAMEWORK THEME MANAGER И PROJECT THEME IMPORT; разделы 17.2–17.8.",
+      "purpose": "Детализировать безопасный цикл импорта темы: выбор файла, проверка совместимости, preview, diff, apply и rollback.",
+      "must_show": [
+        "CSS source and framework target",
+        "Version/license/assets inspection",
+        "Temporary Preview",
+        "Patch plan, CSS entry and rollback"
+      ],
+      "ux_note": "Это отдельный workflow-экран в дополнение к общему Theme Manager из чертежа 11.",
+      "svg_file": "RS_VECTOR_034.svg"
+    },
+    {
+      "drawing_number": 35,
+      "vector_id": "RS-VECTOR-035",
+      "source_ascii_id": "RS-ASCII-035",
+      "title": "Code Editor, Diff and Diagnostics",
+      "uiux_reference": "Часть 18 — CODE EDITOR, DIFF И EXTERNAL EDITOR; разделы 18.1–18.7.",
+      "purpose": "Показать кодовую рабочую область с вкладками, навигацией, diagnostics и Diff review.",
+      "must_show": [
+        "Source tabs and breadcrumbs",
+        "Code editor and problems gutter",
+        "Unified/side-by-side diff",
+        "Apply/reject hunk and undo"
+      ],
+      "ux_note": "Визуальные изменения и ручной код должны сходиться к одному source document model.",
+      "svg_file": "RS_VECTOR_035.svg"
+    },
+    {
+      "drawing_number": 36,
+      "vector_id": "RS-VECTOR-036",
+      "source_ascii_id": "RS-ASCII-036",
+      "title": "External Editor Integration and File Conflict",
+      "uiux_reference": "Часть 18 — CODE EDITOR, DIFF И EXTERNAL EDITOR; разделы 18.7.",
+      "purpose": "Показать выбор внешнего приложения, передачу пути/позиции и разрешение конфликта двух редакторов.",
+      "must_show": [
+        "Open In editor profile",
+        "External process state",
+        "File watcher change detection",
+        "Compare/Reload/Keep buffer"
+      ],
+      "ux_note": "Несохранённый внутренний буфер нельзя молча заменять внешней версией.",
+      "svg_file": "RS_VECTOR_036.svg"
+    },
+    {
+      "drawing_number": 37,
+      "vector_id": "RS-VECTOR-037",
+      "source_ascii_id": "RS-ASCII-037",
+      "title": "Runtime Preview and Device Sessions",
+      "uiux_reference": "Часть 19 — RUNTIME PREVIEW, BROWSER PREVIEW И DEVICE PREVIEW; разделы 19.1–19.5.",
+      "purpose": "Показать Preview Manager, внешний браузер и локальный device preview через краткоживущую LAN-сессию.",
+      "must_show": [
+        "Runtime URL and HMR state",
+        "Open in Browser",
+        "QR code for opted-in LAN preview",
+        "Session list, token and stop control"
+      ],
+      "ux_note": "Localhost-only остаётся настройкой по умолчанию; публичный туннель не создаётся.",
+      "svg_file": "RS_VECTOR_037.svg"
+    },
+    {
+      "drawing_number": 38,
+      "vector_id": "RS-VECTOR-038",
+      "source_ascii_id": "RS-ASCII-038",
+      "title": "Audit Center Findings and Quick Fix Review",
+      "uiux_reference": "Часть 20 — PROJECT AUDIT CENTER И WEB QUALITY DIAGNOSTICS; разделы 20.2–20.7.",
+      "purpose": "Показать подробный список аудита с severity, confidence, фильтрами и staged quick fix.",
+      "must_show": [
+        "Category/severity/confidence filters",
+        "Rule ID and affected resource",
+        "Source navigation and suggested fix",
+        "Diff preview and suppression reason"
+      ],
+      "ux_note": "Finding с уровнем Probable/Heuristic не должен визуально выглядеть как подтверждённая ошибка.",
+      "svg_file": "RS_VECTOR_038.svg"
+    },
+    {
+      "drawing_number": 39,
+      "vector_id": "RS-VECTOR-039",
+      "source_ascii_id": "RS-ASCII-039",
+      "title": "HTML Import Mapping and Conversion Preview",
+      "uiux_reference": "Часть 21 — WEBSITE / HTML IMPORTER И МИГРАЦИОННЫЙ WORKSPACE; разделы 21.1–21.6.",
+      "purpose": "Показать карту импортируемых страниц/ресурсов и сравнение исходной структуры с целевыми React-файлами.",
+      "must_show": [
+        "Source files and linked resources",
+        "Route candidates",
+        "Convert/Preserve/Code Only mapping",
+        "Unsupported scripts and path conflicts"
+      ],
+      "ux_note": "Importer должен сохранять неизвестные конструкции и не исполнять импортируемые scripts.",
+      "svg_file": "RS_VECTOR_039.svg"
+    },
+    {
+      "drawing_number": 40,
+      "vector_id": "RS-VECTOR-040",
+      "source_ascii_id": "RS-ASCII-040",
+      "title": "Asset Details, Fonts and SVG Inspection",
+      "uiux_reference": "Часть 22 — ADVANCED ASSET MANAGER И MEDIA RESOURCES; разделы 22.1–22.7.",
+      "purpose": "Показать детальную карточку ресурса с вариантами, метаданными, лицензией и использованием.",
+      "must_show": [
+        "Image/SVG/font preview",
+        "Family/weight/format/size",
+        "Find Usages and duplicate detection",
+        "Optimize copy vs replace original"
+      ],
+      "ux_note": "Фонты и SVG рассматриваются как ресурсы с происхождением и лицензией; оптимизация не уничтожает оригинал.",
+      "svg_file": "RS_VECTOR_040.svg"
+    },
+    {
+      "drawing_number": 41,
+      "vector_id": "RS-VECTOR-041",
+      "source_ascii_id": "RS-ASCII-041",
+      "title": "Component Package Detail and Catalog",
+      "uiux_reference": "Часть 10 — COMPONENT LIBRARY, CATALOG И ПЕРЕИСПОЛЬЗОВАНИЕ; разделы 10.2–10.7.",
+      "purpose": "Показать страницу пакета компонентов с provenance, лицензией, совместимостью и примерами.",
+      "must_show": [
+        "Package/publisher/version",
+        "Component list and variants",
+        "License and integrity checks",
+        "Install/Update/Remove actions"
+      ],
+      "ux_note": "Установка пакета не исполняет lifecycle scripts автоматически и требует проверки совместимости.",
+      "svg_file": "RS_VECTOR_041.svg"
+    },
+    {
+      "drawing_number": 42,
+      "vector_id": "RS-VECTOR-042",
+      "source_ascii_id": "RS-ASCII-042",
+      "title": "Interactive Media Components",
+      "uiux_reference": "Часть 26 — INTERACTIVE MEDIA И EMBED COMPONENTS; разделы 26.1–26.7.",
+      "purpose": "Показать каталог медиа-компонентов, preview и безопасные настройки embed providers.",
+      "must_show": [
+        "Gallery/lightbox and carousel",
+        "Video/audio and responsive embed",
+        "Keyboard/accessibility controls",
+        "Provider consent and origin allowlist"
+      ],
+      "ux_note": "Внешние медиа-провайдеры должны отображать origin/privacy status и не получать credentials без согласия.",
+      "svg_file": "RS_VECTOR_042.svg"
+    },
+    {
+      "drawing_number": 43,
+      "vector_id": "RS-VECTOR-043",
+      "source_ascii_id": "RS-ASCII-043",
+      "title": "Component Annotations and Review Notes",
+      "uiux_reference": "Часть 27 — COMPONENT ANNOTATIONS И REVIEW NOTES; разделы 27.1–27.6.",
+      "purpose": "Показать привязанные к компоненту/экземпляру/route заметки и жизненный цикл review.",
+      "must_show": [
+        "Annotation anchors on Canvas/Diagram",
+        "Author, date, status, replies and tags",
+        "Resolve/reopen/filter/search",
+        "Orphaned mapping warning"
+      ],
+      "ux_note": "Заметки являются project metadata и не попадают в production build/export.",
+      "svg_file": "RS_VECTOR_043.svg"
+    },
+    {
+      "drawing_number": 44,
+      "vector_id": "RS-VECTOR-044",
+      "source_ascii_id": "RS-ASCII-044",
+      "title": "Form Validation and Submission States",
+      "uiux_reference": "Часть 24 — VISUAL FORM BUILDER; разделы 24.4–24.6.",
+      "purpose": "Показать состояния отдельного поля и формы целиком, включая серверную ошибку и фокусировку.",
+      "must_show": [
+        "Field-level constraints",
+        "Inline help/error association",
+        "Submitting/success/server error",
+        "Focus management after validation"
+      ],
+      "ux_note": "Маски и клиентская валидация не изображаются как замена серверной проверки.",
+      "svg_file": "RS_VECTOR_044.svg"
+    },
+    {
+      "drawing_number": 45,
+      "vector_id": "RS-VECTOR-045",
+      "source_ascii_id": "RS-ASCII-045",
+      "title": "Chart Data and Series Configuration",
+      "uiux_reference": "Часть 25 — VISUAL CHART BUILDER; разделы 25.2–25.6.",
+      "purpose": "Показать настройки данных графика, mapping series, axis and fallback representation.",
+      "must_show": [
+        "Typed data source and fields",
+        "Series labels/color/axis",
+        "Axis/legend/tooltip/grid",
+        "Accessible table fallback"
+      ],
+      "ux_note": "Если график не может быть воспринят визуально, должна быть альтернативная текстовая/табличная сводка.",
+      "svg_file": "RS_VECTOR_045.svg"
+    },
+    {
+      "drawing_number": 46,
+      "vector_id": "RS-VECTOR-046",
+      "source_ascii_id": "RS-ASCII-046",
+      "title": "CMS Collection Schema and Relations",
+      "uiux_reference": "Часть 28 — CONTENT STUDIO И LOCAL CMS; разделы 28.2–28.7.",
+      "purpose": "Показать проектирование коллекции, типов полей, связей и шаблона Repeater.",
+      "must_show": [
+        "Collection schema and stable IDs",
+        "Field types and validation",
+        "Relations/cardinality",
+        "Repeater binding and route template"
+      ],
+      "ux_note": "CMS-контент является локальной моделью и должен быть явно связан с output adapter.",
+      "svg_file": "RS_VECTOR_046.svg"
+    },
+    {
+      "drawing_number": 47,
+      "vector_id": "RS-VECTOR-047",
+      "source_ascii_id": "RS-ASCII-047",
+      "title": "Template Gallery and Template Detail",
+      "uiux_reference": "Часть 29 — TEMPLATE GALLERY И TEMPLATE MANAGEMENT; разделы 29.1–29.6.",
+      "purpose": "Показать обзор шаблонов и страницу конкретного шаблона с требованиями/зависимостями до создания.",
+      "must_show": [
+        "Categories and filters",
+        "Preview and author/publisher",
+        "Framework, license, dependencies",
+        "File tree and conflict preview"
+      ],
+      "ux_note": "Создание из шаблона использует Project Wizard и не перезаписывает существующие файлы молча.",
+      "svg_file": "RS_VECTOR_047.svg"
+    },
+    {
+      "drawing_number": 48,
+      "vector_id": "RS-VECTOR-048",
+      "source_ascii_id": "RS-ASCII-048",
+      "title": "Export Hooks and Permission Review",
+      "uiux_reference": "Часть 30 — CUSTOM EXPORT PROFILES И EXPORT AUTOMATION HOOKS; разделы 30.5–30.7.",
+      "purpose": "Показать pre/post-export hooks, их executable/args, permissions и запуск с контролем результата.",
+      "must_show": [
+        "Hook descriptor and stage",
+        "Executable/args/cwd/timeout",
+        "Required permissions and allowlist",
+        "Output, cancellation and error"
+      ],
+      "ux_note": "Hooks исполняются через Process Supervisor; нельзя превращать их в безграничный shell feature.",
+      "svg_file": "RS_VECTOR_048.svg"
+    },
+    {
+      "drawing_number": 49,
+      "vector_id": "RS-VECTOR-049",
+      "source_ascii_id": "RS-ASCII-049",
+      "title": "SEO Metadata and Route Audit",
+      "uiux_reference": "Часть 31 — SEO И WEB QUALITY TOOLKIT; разделы 31.1–31.7.",
+      "purpose": "Показать per-route metadata, social preview и audit results с учётом возможностей framework adapter.",
+      "must_show": [
+        "Title/description/canonical/locale",
+        "Open Graph/social card preview",
+        "Sitemap/robots/favicons/structured data",
+        "Route-level SEO audit"
+      ],
+      "ux_note": "UI должен сообщать ограничения client-only SPA и не обещать server-rendered SEO без соответствующего adapter.",
+      "svg_file": "RS_VECTOR_049.svg"
+    },
+    {
+      "drawing_number": 50,
+      "vector_id": "RS-VECTOR-050",
+      "source_ascii_id": "RS-ASCII-050",
+      "title": "AI Context Review and Permission Scope",
+      "uiux_reference": "Часть 33 — AI ASSISTANT И AI AGENT WORKSPACE; разделы 33.2–33.8.",
+      "purpose": "Показать обзор отправляемого контекста и разрешений до вызова внешнего AI provider.",
+      "must_show": [
+        "Provider/model/endpoint domain",
+        "Included files and excluded secrets",
+        "Read/write/task/terminal permission scope",
+        "Privacy notice and confirmation"
+      ],
+      "ux_note": "Контекст прозрачен; секреты блокируются, а terminal/secret scopes не наследуются по умолчанию.",
+      "svg_file": "RS_VECTOR_050.svg"
+    },
+    {
+      "drawing_number": 51,
+      "vector_id": "RS-VECTOR-051",
+      "source_ascii_id": "RS-ASCII-051",
+      "title": "Extension Marketplace and Trust Review",
+      "uiux_reference": "Часть 34 — EXTENSION PLATFORM И EXTENSION MANAGER; разделы 34.2–34.8.",
+      "purpose": "Показать каталог сторонних расширений и экран проверки издателя, совместимости и capability permissions.",
+      "must_show": [
+        "Search/categories and featured extensions",
+        "Publisher identity and signatures",
+        "API compatibility and license",
+        "Requested capabilities and risk"
+      ],
+      "ux_note": "Установка расширения не означает автоматическую выдачу всех запрошенных полномочий.",
+      "svg_file": "RS_VECTOR_051.svg"
+    },
+    {
+      "drawing_number": 52,
+      "vector_id": "RS-VECTOR-052",
+      "source_ascii_id": "RS-ASCII-052",
+      "title": "Application Settings and Preferences",
+      "uiux_reference": "Часть 37 — APPLICATION SETTINGS, LOCALIZATION И PERSONALIZATION; разделы 37.1–37.7.",
+      "purpose": "Показать глобальные настройки, поиск, категории, scope и reset precedence.",
+      "must_show": [
+        "Searchable settings categories",
+        "User/workspace/project scopes",
+        "Theme, density, editor, terminal",
+        "Privacy/security and reset behavior"
+      ],
+      "ux_note": "Секреты не сохраняются в обычных settings files; приоритет scope виден пользователю.",
+      "svg_file": "RS_VECTOR_052.svg"
+    },
+    {
+      "drawing_number": 53,
+      "vector_id": "RS-VECTOR-053",
+      "source_ascii_id": "RS-ASCII-053",
+      "title": "Update Manager and Desktop Integration",
+      "uiux_reference": "Часть 38 — UPDATES, DESKTOP INTEGRATION, HELP И DIAGNOSTICS; разделы 38.1–38.7.",
+      "purpose": "Показать обновление приложения, restart/recovery и системные desktop integrations.",
+      "must_show": [
+        "Current/new version and release notes",
+        "Stable/preview channel",
+        "Download/install/restart progress",
+        "Open-with, native dialogs and diagnostics export"
+      ],
+      "ux_note": "Перед restart предупреждаются о незавершённых задачах и несохранённых документах.",
+      "svg_file": "RS_VECTOR_053.svg"
+    },
+    {
+      "drawing_number": 54,
+      "vector_id": "RS-VECTOR-054",
+      "source_ascii_id": "RS-ASCII-054",
+      "title": "Platform Workspace and Adapter Capabilities",
+      "uiux_reference": "Часть 39 — ПЛАТФОРМЕННЫЕ РАБОЧИЕ ОБЛАСТИ И PROJECT-TYPE UX; разделы 39.1–39.7.",
+      "purpose": "Показать разные project targets и capabilities, не создавая видимости универсальной поддержки.",
+      "must_show": [
+        "React Web / Desktop / Framework Web",
+        "Capacitor / React Native / Python Sidecar",
+        "P0-P4 support status",
+        "Unsupported/coming later capability explanation"
+      ],
+      "ux_note": "React Native и React Web используют разные renderers; адаптер показывает точные ограничения.",
+      "svg_file": "RS_VECTOR_054.svg"
+    },
+    {
+      "drawing_number": 55,
+      "vector_id": "RS-VECTOR-055",
+      "source_ascii_id": "RS-ASCII-055",
+      "title": "Accessibility and Keyboard Navigation Map",
+      "uiux_reference": "Часть 41 — ACCESSIBILITY, ERGONOMICS И PRODUCTIVITY UX; разделы 41.1–41.5.",
+      "purpose": "Показать порядок фокуса и клавиатурную навигацию по сложному Workbench без мыши.",
+      "must_show": [
+        "Focus order across dock and tabs",
+        "Visible focus ring",
+        "Command shortcuts",
+        "Screen reader names and reduced motion"
+      ],
+      "ux_note": "Любая основная операция должна быть доступна с клавиатуры, а сложные поверхности — иметь понятную навигационную модель.",
+      "svg_file": "RS_VECTOR_055.svg"
+    },
+    {
+      "drawing_number": 56,
+      "vector_id": "RS-VECTOR-056",
+      "source_ascii_id": "RS-ASCII-056",
+      "title": "Global Empty, Loading and Unsupported States",
+      "uiux_reference": "Часть 40 — ГЛОБАЛЬНЫЕ СОСТОЯНИЯ, ОШИБКИ И ВОССТАНОВЛЕНИЕ; разделы 40.1–40.6.",
+      "purpose": "Свести основные неошибочные состояния интерфейса и различие между empty/loading/disabled/unsupported.",
+      "must_show": [
+        "No project/no selection/no results",
+        "Loading and cancellable job",
+        "Partial/Code Only unsupported state",
+        "Retry, locate and recovery actions"
+      ],
+      "ux_note": "Отсутствие данных не должно выглядеть как ошибка, а неподдерживаемая функция не должна маскироваться под сломанную.",
+      "svg_file": "RS_VECTOR_056.svg"
+    },
+    {
+      "drawing_number": 57,
+      "vector_id": "RS-VECTOR-057",
+      "source_ascii_id": "RS-ASCII-057",
+      "title": "Process Runner and Terminal Sessions",
+      "uiux_reference": "Часть 35 — DEBUGGER, TASK RUNNER И TERMINAL WORKSPACES; разделы 35.3–35.5.",
+      "purpose": "Показать очередь задач, supervised process execution и несколько независимых терминальных сессий.",
+      "must_show": [
+        "Task queue and per-task status",
+        "Executable/args/cwd/timeout",
+        "Multiple terminal sessions and split",
+        "Cancellation, output channels and permissions"
+      ],
+      "ux_note": "Произвольный shell не доступен агентам/расширениям автоматически; команды запускаются с явными правами и наблюдаемым статусом.",
+      "svg_file": "RS_VECTOR_057.svg"
+    }
+  ]
+}
